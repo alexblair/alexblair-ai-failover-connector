@@ -1,6 +1,6 @@
 === AlexBlair AI Failover Connector ===
 Contributors: alexblair
-Tags: ai, connector, openai, llm, model-detection
+Tags: ai, connector, openai, llm, api
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
