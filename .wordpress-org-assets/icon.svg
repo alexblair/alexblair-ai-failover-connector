@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AlexBlair AI Failover Connector">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="0.5" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="49" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round">
+    <path d="M52 75 C105 75 118 128 136 128" opacity="0.6"/>
+    <path d="M52 128 C105 128 118 128 136 128"/>
+    <path d="M52 181 C105 181 118 128 136 128" opacity="0.6"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="52" cy="75" r="8"/><circle cx="52" cy="128" r="8"/><circle cx="52" cy="181" r="8"/>
+    <circle cx="136" cy="128" r="21"/>
+  </g>
+  <g fill="#4f46e5">
+    <circle cx="52" cy="75" r="3.5"/><circle cx="52" cy="128" r="3.5"/><circle cx="52" cy="181" r="3.5"/>
+    <circle cx="136" cy="128" r="7"/>
+  </g>
+  <path d="M136 128 H209" fill="none" stroke="#10b981" stroke-width="11" stroke-linecap="round"/>
+  <path d="M205 104 L230 128 L205 152 Z" fill="#10b981"/>
+</svg>

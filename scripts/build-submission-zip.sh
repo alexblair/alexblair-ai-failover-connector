@@ -58,6 +58,7 @@ EXCLUDES=(
 	"${SLUG}/.git/*"
 	"${SLUG}/.gitignore"
 	"${SLUG}/.pcpignore"
+	"${SLUG}/README-zh_CN.md"
 	"${SLUG}/.DS_Store"
 	"${SLUG}/*.zip"
 )
@@ -97,7 +98,7 @@ for required in "${SLUG}/plugin.php" "${SLUG}/readme.txt"; do
 done
 
 # 排除项复核：若这些路径出现在包里，说明排除规则失效。
-if grep -E -q "^${SLUG}/(tests|scripts|docs|\.wordpress-org-assets)/|^${SLUG}/languages/strings" <<<"$LISTING"; then
+if grep -E -q "^${SLUG}/(tests|scripts|docs|\.wordpress-org-assets)/|^${SLUG}/languages/strings|^${SLUG}/README-zh_CN\.md" <<<"$LISTING"; then
 	echo "FAIL: 排除目录/文件仍出现在 zip 内，请检查 EXCLUDES。" >&2
 	rm -f "$OUTPUT"
 	exit 1
