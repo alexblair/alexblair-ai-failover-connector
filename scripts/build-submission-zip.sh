@@ -57,6 +57,7 @@ EXCLUDES=(
 	"${SLUG}/languages/strings*.php"
 	"${SLUG}/.git/*"
 	"${SLUG}/.gitignore"
+	"${SLUG}/.pcpignore"
 	"${SLUG}/.DS_Store"
 	"${SLUG}/*.zip"
 )

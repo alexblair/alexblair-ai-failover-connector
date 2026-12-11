@@ -1,0 +1,6 @@
+# 本地开发专用目录：不进入提交包，Plugin Check UI 勾选
+# "Use .pcpignore custom exclusions" 后即可与提交包检查范围一致。
+/scripts/
+/tests/
+/docs/
+/.wordpress-org-assets/
