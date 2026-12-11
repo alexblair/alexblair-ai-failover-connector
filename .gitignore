@@ -1,0 +1,19 @@
+# GitHub 仓库只提交代码与运行必需文件。
+# docs/ 下的开发文档、设计分析、AI 沟通文档与提交清单一律本地留档，不进仓库。
+/docs/
+
+# wordpress.org SVN 上架素材（icon/banner/screenshot）的本地暂存，不进 GitHub
+/.wordpress-org-assets/
+
+# 构建/运行临时产物（提交包由 scripts/build-submission-zip.sh 生成，不入库）
+*.zip
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# 说明：
+# - plugin.php、readme.txt / readme-zh_CN.txt、uninstall.php、src/、assets/、
+#   data/、languages/（含编译后的 .po/.mo）、scripts/、tests/ 都会提交。
+# - scripts/ 与 tests/ 是源码的一部分（构建与自检脚本），不属于文档。
+# - 若要进一步收紧，可在此追加规则；但改完必须同步 docs/GITHUB-REPO-SETUP.md 的说明。

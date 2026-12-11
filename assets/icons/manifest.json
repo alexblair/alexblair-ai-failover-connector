@@ -1,0 +1,1458 @@
+{
+    "302ai": {
+        "file": "assets/icons/302ai.svg",
+        "source": "models.dev",
+        "width": "1046",
+        "height": "1046",
+        "viewBox": "0 0 2048 2048",
+        "aspect": 1
+    },
+    "abacus": {
+        "file": "assets/icons/abacus.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "abliteration-ai": {
+        "file": "assets/icons/abliteration-ai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 220 32",
+        "aspect": 6.875
+    },
+    "above": {
+        "file": "assets/icons/above.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "agentrouter": {
+        "file": "assets/icons/agentrouter.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "agnes": {
+        "file": "assets/icons/agnes.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 1024 1024",
+        "aspect": 1
+    },
+    "ai-router": {
+        "file": "assets/icons/ai-router.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 64 64",
+        "aspect": 1
+    },
+    "aiand": {
+        "file": "assets/icons/aiand.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "aimlapi": {
+        "file": "assets/icons/aimlapi.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 16 16",
+        "aspect": 1
+    },
+    "ainetcafe": {
+        "file": "assets/icons/ainetcafe.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "aixy": {
+        "file": "assets/icons/aixy.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 64 64",
+        "aspect": 1
+    },
+    "aki-io": {
+        "file": "assets/icons/aki-io.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 1032 541",
+        "aspect": 1.908
+    },
+    "alibaba": {
+        "file": "assets/icons/alibaba.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "alibaba-cn": {
+        "file": "assets/icons/alibaba-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "alibaba-coding-plan": {
+        "file": "assets/icons/alibaba-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "alibaba-coding-plan-cn": {
+        "file": "assets/icons/alibaba-coding-plan-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "alibaba-token-plan": {
+        "file": "assets/icons/alibaba-token-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "alibaba-token-plan-cn": {
+        "file": "assets/icons/alibaba-token-plan-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "ambient": {
+        "file": "assets/icons/ambient.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 1000 1000",
+        "aspect": 1
+    },
+    "amd": {
+        "file": "assets/icons/amd.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "anyapi": {
+        "file": "assets/icons/anyapi.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "",
+        "viewBox": "0 0 44 40",
+        "aspect": 1.1
+    },
+    "arcee": {
+        "file": "assets/icons/arcee.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "auriko": {
+        "file": "assets/icons/auriko.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 230 230",
+        "aspect": 1
+    },
+    "bailing": {
+        "file": "assets/icons/bailing.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "baseten": {
+        "file": "assets/icons/baseten.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "bee": {
+        "file": "assets/icons/bee.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 12540 12540",
+        "aspect": 1
+    },
+    "berget": {
+        "file": "assets/icons/berget.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 463 419",
+        "aspect": 1
+    },
+    "blueclaw": {
+        "file": "assets/icons/blueclaw.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "bothub": {
+        "file": "assets/icons/bothub.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 500 500",
+        "aspect": 1
+    },
+    "boundless": {
+        "file": "assets/icons/boundless.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 271 263",
+        "aspect": 1.03
+    },
+    "claudinio": {
+        "file": "assets/icons/claudinio.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 258 187",
+        "aspect": 1.38
+    },
+    "cloudferro-sherlock": {
+        "file": "assets/icons/cloudferro-sherlock.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "commandcode": {
+        "file": "assets/icons/commandcode.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 700 700",
+        "aspect": 1
+    },
+    "coralbricks": {
+        "file": "assets/icons/coralbricks.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 636.72 636.72",
+        "aspect": 1
+    },
+    "crossmodel": {
+        "file": "assets/icons/crossmodel.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 64 64",
+        "aspect": 1
+    },
+    "crusoe": {
+        "file": "assets/icons/crusoe.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 121 30",
+        "aspect": 4.033
+    },
+    "daoxe": {
+        "file": "assets/icons/daoxe.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "deepseek": {
+        "file": "assets/icons/deepseek.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "digitalocean": {
+        "file": "assets/icons/digitalocean.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "-14 -14 100.8 100.8",
+        "aspect": 1
+    },
+    "dinference": {
+        "file": "assets/icons/dinference.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "",
+        "aspect": 1
+    },
+    "drun": {
+        "file": "assets/icons/drun.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 900 400",
+        "aspect": 2.25
+    },
+    "ebcloud": {
+        "file": "assets/icons/ebcloud.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 29 29",
+        "aspect": 1
+    },
+    "echo": {
+        "file": "assets/icons/echo.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "edenai": {
+        "file": "assets/icons/edenai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 52 64",
+        "aspect": 0.813
+    },
+    "empiriolabs": {
+        "file": "assets/icons/empiriolabs.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "engy": {
+        "file": "assets/icons/engy.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 1024 1024",
+        "aspect": 1
+    },
+    "evroc": {
+        "file": "assets/icons/evroc.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 32.2 24.415",
+        "aspect": 1.319
+    },
+    "fastrouter": {
+        "file": "assets/icons/fastrouter.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "fireworks-ai": {
+        "file": "assets/icons/fireworks-ai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "freemodel": {
+        "file": "assets/icons/freemodel.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "friendli": {
+        "file": "assets/icons/friendli.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "frogbot": {
+        "file": "assets/icons/frogbot.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "github-copilot": {
+        "file": "assets/icons/github-copilot.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "greenpt": {
+        "file": "assets/icons/greenpt.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 512 512",
+        "aspect": 1
+    },
+    "helicone": {
+        "file": "assets/icons/helicone.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "hetzner": {
+        "file": "assets/icons/hetzner.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "hopper": {
+        "file": "assets/icons/hopper.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "hpc-ai": {
+        "file": "assets/icons/hpc-ai.svg",
+        "source": "models.dev",
+        "width": "384px",
+        "height": "86px",
+        "viewBox": "0 0 384 86",
+        "aspect": 4.465
+    },
+    "huggingface": {
+        "file": "assets/icons/huggingface.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "hyper": {
+        "file": "assets/icons/hyper.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "impossibl": {
+        "file": "assets/icons/impossibl.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 256 256",
+        "aspect": 1
+    },
+    "inception": {
+        "file": "assets/icons/inception.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 322 329",
+        "aspect": 0.979
+    },
+    "inceptron": {
+        "file": "assets/icons/inceptron.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 90.158706 90.190743",
+        "aspect": 1
+    },
+    "inco": {
+        "file": "assets/icons/inco.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 48 48",
+        "aspect": 1
+    },
+    "inference": {
+        "file": "assets/icons/inference.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "inferx": {
+        "file": "assets/icons/inferx.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "-250 -250 892 989",
+        "aspect": 0.902
+    },
+    "io-net": {
+        "file": "assets/icons/io-net.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "iteracompute": {
+        "file": "assets/icons/iteracompute.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 500 500",
+        "aspect": 1
+    },
+    "jalapeno": {
+        "file": "assets/icons/jalapeno.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "jiekou": {
+        "file": "assets/icons/jiekou.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "kenari": {
+        "file": "assets/icons/kenari.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 512 512",
+        "aspect": 1
+    },
+    "kilo": {
+        "file": "assets/icons/kilo.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "kimi-code-plan-cn": {
+        "file": "assets/icons/kimi-code-plan-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "kimi-code-plan-global": {
+        "file": "assets/icons/kimi-code-plan-global.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "klokintegration": {
+        "file": "assets/icons/klokintegration.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "-25.215 0 540.82 540.82",
+        "aspect": 1
+    },
+    "kosmik": {
+        "file": "assets/icons/kosmik.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "105.18 99.64 860.08 860.08",
+        "aspect": 1
+    },
+    "kuae-cloud-coding-plan": {
+        "file": "assets/icons/kuae-cloud-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "liquid": {
+        "file": "assets/icons/liquid.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "4.5 4.3 22 22",
+        "aspect": 1
+    },
+    "llmgateway": {
+        "file": "assets/icons/llmgateway.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "llmgateway-providers": {
+        "file": "assets/icons/llmgateway-providers.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "llmtr": {
+        "file": "assets/icons/llmtr.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "14 6 38 24",
+        "aspect": 1.583
+    },
+    "longcat": {
+        "file": "assets/icons/longcat.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 36 36",
+        "aspect": 1
+    },
+    "lowrouter": {
+        "file": "assets/icons/lowrouter.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 -14 179 179",
+        "aspect": 1
+    },
+    "lucidquery": {
+        "file": "assets/icons/lucidquery.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "meganova": {
+        "file": "assets/icons/meganova.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 1000 1000",
+        "aspect": 1
+    },
+    "melious": {
+        "file": "assets/icons/melious.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 800 800",
+        "aspect": 1
+    },
+    "minimax": {
+        "file": "assets/icons/minimax.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "minimax-cn": {
+        "file": "assets/icons/minimax-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "minimax-cn-coding-plan": {
+        "file": "assets/icons/minimax-cn-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "minimax-coding-plan": {
+        "file": "assets/icons/minimax-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "mixlayer": {
+        "file": "assets/icons/mixlayer.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "moark": {
+        "file": "assets/icons/moark.svg",
+        "source": "models.dev",
+        "width": "40",
+        "height": "40",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "modal": {
+        "file": "assets/icons/modal.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 368 192",
+        "aspect": 1.917
+    },
+    "model-oracle-ai": {
+        "file": "assets/icons/model-oracle-ai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "modelis": {
+        "file": "assets/icons/modelis.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "modelscope": {
+        "file": "assets/icons/modelscope.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "modular": {
+        "file": "assets/icons/modular.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 -1.5692 30.744 30.744",
+        "aspect": 1
+    },
+    "moonshotai": {
+        "file": "assets/icons/moonshotai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "moonshotai-cn": {
+        "file": "assets/icons/moonshotai-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "morph": {
+        "file": "assets/icons/morph.svg",
+        "source": "opencode",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "munito": {
+        "file": "assets/icons/munito.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 33 5",
+        "aspect": 6.6
+    },
+    "munito-eu": {
+        "file": "assets/icons/munito-eu.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 33 5",
+        "aspect": 6.6
+    },
+    "nan": {
+        "file": "assets/icons/nan.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 100 100",
+        "aspect": 1
+    },
+    "nano-gpt": {
+        "file": "assets/icons/nano-gpt.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "nearai": {
+        "file": "assets/icons/nearai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 208.28 208.28",
+        "aspect": 1
+    },
+    "nebius": {
+        "file": "assets/icons/nebius.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "neuralwatt": {
+        "file": "assets/icons/neuralwatt.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "nova": {
+        "file": "assets/icons/nova.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "novita-ai": {
+        "file": "assets/icons/novita-ai.svg",
+        "source": "models.dev",
+        "width": "40",
+        "height": "40",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "nvidia": {
+        "file": "assets/icons/nvidia.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "oci": {
+        "file": "assets/icons/oci.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "ofox": {
+        "file": "assets/icons/ofox.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "ollama-cloud": {
+        "file": "assets/icons/ollama-cloud.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "opencode": {
+        "file": "assets/icons/opencode.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "opencode-go": {
+        "file": "assets/icons/opencode-go.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "openreason": {
+        "file": "assets/icons/openreason.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "openrouter": {
+        "file": "assets/icons/openrouter.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "opper": {
+        "file": "assets/icons/opper.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 315 315",
+        "aspect": 1
+    },
+    "orcarouter": {
+        "file": "assets/icons/orcarouter.svg",
+        "source": "models.dev",
+        "width": "42px",
+        "height": "22px",
+        "viewBox": "0 0 42 22",
+        "aspect": 1.909
+    },
+    "ovhcloud": {
+        "file": "assets/icons/ovhcloud.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "pareto": {
+        "file": "assets/icons/pareto.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "35 29 180 180",
+        "aspect": 1
+    },
+    "pendra": {
+        "file": "assets/icons/pendra.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 150 150",
+        "aspect": 1
+    },
+    "pioneer": {
+        "file": "assets/icons/pioneer.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 80 80",
+        "aspect": 1
+    },
+    "poe": {
+        "file": "assets/icons/poe.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "poolside": {
+        "file": "assets/icons/poolside.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 128 128",
+        "aspect": 1
+    },
+    "prime": {
+        "file": "assets/icons/prime.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 205 205",
+        "aspect": 1
+    },
+    "qihang-ai": {
+        "file": "assets/icons/qihang-ai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "qiniu-ai": {
+        "file": "assets/icons/qiniu-ai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "reflection": {
+        "file": "assets/icons/reflection.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "64 64 272 272",
+        "aspect": 1
+    },
+    "regolo-ai": {
+        "file": "assets/icons/regolo-ai.svg",
+        "source": "models.dev",
+        "width": "32",
+        "height": "32",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "routing-run": {
+        "file": "assets/icons/routing-run.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "runinfra": {
+        "file": "assets/icons/runinfra.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 400 400",
+        "aspect": 1
+    },
+    "sambanova": {
+        "file": "assets/icons/sambanova.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "-0.5 -3 52 52",
+        "aspect": 1
+    },
+    "sarvam": {
+        "file": "assets/icons/sarvam.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 500 500",
+        "aspect": 1
+    },
+    "scaleway": {
+        "file": "assets/icons/scaleway.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "scnet-token-plan": {
+        "file": "assets/icons/scnet-token-plan.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 93.204 21.284",
+        "aspect": 4.379
+    },
+    "scx-ai": {
+        "file": "assets/icons/scx-ai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 512 512",
+        "aspect": 1
+    },
+    "sensenova": {
+        "file": "assets/icons/sensenova.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 25.72 25.72",
+        "aspect": 1
+    },
+    "siliconflow": {
+        "file": "assets/icons/siliconflow.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "siliconflow-cn": {
+        "file": "assets/icons/siliconflow-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "stackit": {
+        "file": "assets/icons/stackit.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 41.536063 41.536063",
+        "aspect": 1
+    },
+    "standardcompute": {
+        "file": "assets/icons/standardcompute.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "stepfun": {
+        "file": "assets/icons/stepfun.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 28 28",
+        "aspect": 1
+    },
+    "stepfun-ai": {
+        "file": "assets/icons/stepfun-ai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 28 28",
+        "aspect": 1
+    },
+    "stepfun-ai-step-plan": {
+        "file": "assets/icons/stepfun-ai-step-plan.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 28 28",
+        "aspect": 1
+    },
+    "stepfun-step-plan": {
+        "file": "assets/icons/stepfun-step-plan.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 28 28",
+        "aspect": 1
+    },
+    "subconscious": {
+        "file": "assets/icons/subconscious.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 205 199",
+        "aspect": 1.03
+    },
+    "submodel": {
+        "file": "assets/icons/submodel.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "tencent-coding-plan": {
+        "file": "assets/icons/tencent-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "tencent-token-plan": {
+        "file": "assets/icons/tencent-token-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "tencent-tokenhub": {
+        "file": "assets/icons/tencent-tokenhub.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 32 32",
+        "aspect": 1
+    },
+    "tensorx": {
+        "file": "assets/icons/tensorx.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 70 70",
+        "aspect": 1
+    },
+    "the-grid-ai": {
+        "file": "assets/icons/the-grid-ai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "thinkingmachines": {
+        "file": "assets/icons/thinkingmachines.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "tinfoil": {
+        "file": "assets/icons/tinfoil.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 960 960",
+        "aspect": 1
+    },
+    "tokengo": {
+        "file": "assets/icons/tokengo.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "tokenrouter": {
+        "file": "assets/icons/tokenrouter.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "trustedrouter": {
+        "file": "assets/icons/trustedrouter.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "umans-ai": {
+        "file": "assets/icons/umans-ai.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 130 130",
+        "aspect": 1
+    },
+    "umans-ai-coding-plan": {
+        "file": "assets/icons/umans-ai-coding-plan.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 130 130",
+        "aspect": 1
+    },
+    "unorouter": {
+        "file": "assets/icons/unorouter.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 250 250",
+        "aspect": 1
+    },
+    "vancine": {
+        "file": "assets/icons/vancine.svg",
+        "source": "models.dev",
+        "width": "1.6",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "vispark": {
+        "file": "assets/icons/vispark.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "volcengine": {
+        "file": "assets/icons/volcengine.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "volcengine-coding-plan": {
+        "file": "assets/icons/volcengine-coding-plan.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "vultr": {
+        "file": "assets/icons/vultr.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "wafer.ai": {
+        "file": "assets/icons/wafer.ai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "wallaby": {
+        "file": "assets/icons/wallaby.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 1024 1024",
+        "aspect": 1
+    },
+    "wally": {
+        "file": "assets/icons/wally.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "wandb": {
+        "file": "assets/icons/wandb.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "15 -7 160 160",
+        "aspect": 1
+    },
+    "xiaomi": {
+        "file": "assets/icons/xiaomi.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "xiaomi-token-plan-ams": {
+        "file": "assets/icons/xiaomi-token-plan-ams.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "xiaomi-token-plan-cn": {
+        "file": "assets/icons/xiaomi-token-plan-cn.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "xiaomi-token-plan-sgp": {
+        "file": "assets/icons/xiaomi-token-plan-sgp.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "xpersona": {
+        "file": "assets/icons/xpersona.svg",
+        "source": "models.dev",
+        "width": "",
+        "height": "",
+        "viewBox": "0 0 938 938",
+        "aspect": 1
+    },
+    "zai": {
+        "file": "assets/icons/zai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "zai-coding-plan": {
+        "file": "assets/icons/zai-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "zeldoc": {
+        "file": "assets/icons/zeldoc.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 24 24",
+        "aspect": 1
+    },
+    "zenifra": {
+        "file": "assets/icons/zenifra.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 1000 1000",
+        "aspect": 1
+    },
+    "zenmux": {
+        "file": "assets/icons/zenmux.svg",
+        "source": "models.dev",
+        "width": "20",
+        "height": "20",
+        "viewBox": "0 0 20 20",
+        "aspect": 1
+    },
+    "zhipuai": {
+        "file": "assets/icons/zhipuai.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    },
+    "zhipuai-coding-plan": {
+        "file": "assets/icons/zhipuai-coding-plan.svg",
+        "source": "models.dev",
+        "width": "24",
+        "height": "24",
+        "viewBox": "0 0 40 40",
+        "aspect": 1
+    }
+}

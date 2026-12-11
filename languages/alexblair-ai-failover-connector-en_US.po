@@ -1,0 +1,832 @@
+msgid ""
+msgstr ""
+
+
+
+msgid "API Key encryption"
+msgstr "API Key encryption"
+
+msgid "API base URL"
+msgstr "API base URL"
+
+msgid "The WP_SECRETS_KEY in wp-config.php is invalid (empty, a placeholder, or the same as another key). Please fix it manually."
+msgstr "The WP_SECRETS_KEY in wp-config.php is invalid (empty, a placeholder, or the same as another key). Please fix it manually."
+
+msgid "The WP_SECRETS_KEY in wp-config.php is invalid (empty, a placeholder, or the same as another key). Please fix it manually before saving."
+msgstr "The WP_SECRETS_KEY in wp-config.php is invalid (empty, a placeholder, or the same as another key). Please fix it manually before saving."
+
+msgid "· No vision"
+msgstr "· No vision"
+
+msgid "· Vision supported (text+image)"
+msgstr "· Vision supported (text+image)"
+
+msgid "「Test connection」and「Detect available models」save the current connection settings first, so the endpoint you test is the one the AI Client uses.「Initialize model parameters」re-reads the endpoint and discards all manual changes (including enabled/disabled states); the catalog is rebuilt from the endpoint data only."
+msgstr "「Test connection」and「Detect available models」save the current connection settings first, so the endpoint you test is the one the AI Client uses.「Initialize model parameters」re-reads the endpoint and discards all manual changes (including enabled/disabled states); the catalog is rebuilt from the endpoint data only."
+
+msgid "Context window"
+msgstr "Context window"
+
+msgid "Discard all manual changes and rebuild the model catalog from the endpoint"
+msgstr "Discard all manual changes and rebuild the model catalog from the endpoint"
+
+msgid "Temporary file content check failed"
+msgstr "Temporary file content check failed"
+
+msgid "Never detected"
+msgstr "Never detected"
+
+msgid "Model selection is controlled by the WordPress AI plugin: open Settings → AI, click the Developer Tools icon, enable「Model selection」, then choose a provider and model for each feature. To use this connector, select it as the provider and pick an enabled model above."
+msgstr "Model selection is controlled by the WordPress AI plugin: open Settings → AI, click the Developer Tools icon, enable「Model selection」, then choose a provider and model for each feature. To use this connector, select it as the provider and pick an enabled model above."
+
+msgid "Save model settings"
+msgstr "Save model settings"
+
+msgid "Save settings"
+msgstr "Save settings"
+
+msgid "Select none"
+msgstr "Select none"
+
+msgid "Select all"
+msgstr "Select all"
+
+msgid "OpenAI-compatible root URL, usually ending in /v1. /models and /chat/completions are appended automatically."
+msgstr "OpenAI-compatible root URL, usually ending in /v1. /models and /chat/completions are appended automatically."
+
+msgid "Failed to write wp-config.php: %s. Please manually add define( 'WP_SECRETS_KEY', '...' ); below the salts."
+msgstr "Failed to write wp-config.php: %s. Please manually add define( 'WP_SECRETS_KEY', '...' ); below the salts."
+
+msgid "Initialize model parameters"
+msgstr "Initialize model parameters"
+
+msgid "Enabled"
+msgstr "Enabled"
+
+msgid "Enable (allow writing WP_SECRETS_KEY to wp-config.php)"
+msgstr "Enable (allow writing WP_SECRETS_KEY to wp-config.php)"
+
+msgid "Chinese providers"
+msgstr "Chinese providers"
+
+msgid "Global services"
+msgstr "Global services"
+
+msgid "Image generation"
+msgstr "Image generation"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "Chat history"
+msgstr "Chat history"
+
+msgid "Actual request:"
+msgstr "Actual request:"
+
+msgid "Display name"
+msgstr "Display name"
+
+msgid "Embeddings"
+msgstr "Embeddings"
+
+msgid "Tool calling"
+msgstr "Tool calling"
+
+msgid "%1$d of %2$d enabled"
+msgstr "%1$d of %2$d enabled"
+
+msgid "WP_SECRETS_KEY has been generated and written to wp-config.php. On the next page load the AI plugin will store API keys encrypted (no longer in plain text in the database)."
+msgstr "WP_SECRETS_KEY has been generated and written to wp-config.php. On the next page load the AI plugin will store API keys encrypted (no longer in plain text in the database)."
+
+msgid "The current encryption master key is invalid and old keys cannot be decrypted. Please re-enter the API key and save again."
+msgstr "The current encryption master key is invalid and old keys cannot be decrypted. Please re-enter the API key and save again."
+
+msgid "wp-config.php not found; key encryption could not be enabled."
+msgstr "wp-config.php not found; key encryption could not be enabled."
+
+msgid "Filter by model ID / name"
+msgstr "Filter by model ID / name"
+
+msgid "Filter by model ID or name"
+msgstr "Filter by model ID or name"
+
+msgid "Reasoning"
+msgstr "Reasoning"
+
+msgid "Supports text+image input"
+msgstr "Supports text+image input"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text generation"
+msgstr "Text generation"
+
+msgid "Text-to-speech"
+msgstr "Text-to-speech"
+
+msgid "Document"
+msgstr "Document"
+
+msgid "Connectivity test with the new API key failed: %s. No settings or data were changed."
+msgstr "Connectivity test with the new API key failed: %s. No settings or data were changed."
+
+msgid "Could not initialize WP_Filesystem; wp-config.php was not written."
+msgstr "Could not initialize WP_Filesystem; wp-config.php was not written."
+
+msgid "Could not find a safe insertion point in wp-config.php; the file was not changed."
+msgstr "Could not find a safe insertion point in wp-config.php; the file was not changed."
+
+msgid "Could not replace wp-config.php"
+msgstr "Could not replace wp-config.php"
+
+msgid "No vision"
+msgstr "No vision"
+
+msgid "Old encrypted credentials can no longer be decrypted. Please re-enter the API key on the settings page to rebuild encryption."
+msgstr "Old encrypted credentials can no longer be decrypted. Please re-enter the API key on the settings page to rebuild encryption."
+
+msgid "Old encrypted credentials could not be decrypted; encryption was rebuilt with the new key that passed the connectivity test (%d models found). Other settings are unchanged; the new key will be stored encrypted on the next page load."
+msgstr "Old encrypted credentials could not be decrypted; encryption was rebuilt with the new key that passed the connectivity test (%d models found). Other settings are unchanged; the new key will be stored encrypted on the next page load."
+
+msgid "The provider name shown in the WordPress AI interface."
+msgstr "The provider name shown in the WordPress AI interface."
+
+msgid "Max output"
+msgstr "Max output"
+
+msgid "Last detection: %s. Each model is a card showing all 8 capabilities, 5 input/output modalities and every feature flag from the endpoint; narrow screens use one column. Use the toolbar to filter, enable models and correct values.「Image」means image generation; image input is shown by the「Vision」badge or「Input modalities → Image」(WordPress requires text+image for vision). Re-detection keeps only fields you changed and refreshes the rest."
+msgstr "Last detection: %s. Each model is a card showing all 8 capabilities, 5 input/output modalities and every feature flag from the endpoint; narrow screens use one column. Use the toolbar to filter, enable models and correct values.「Image」means image generation; image input is shown by the「Vision」badge or「Input modalities → Image」(WordPress requires text+image for vision). Re-detection keeps only fields you changed and refreshes the rest."
+
+msgid "Provider preset"
+msgstr "Provider preset"
+
+msgid "Insufficient permissions; wp-config.php was not changed."
+msgstr "Insufficient permissions; wp-config.php was not changed."
+
+msgid "Insufficient permissions; no settings were changed."
+msgstr "Insufficient permissions; no settings were changed."
+
+msgid "Source"
+msgstr "Source"
+
+msgid "Verify SSL certificate"
+msgstr "Verify SSL certificate"
+
+msgid "Detect available models"
+msgstr "Detect available models"
+
+msgid "Models and capabilities"
+msgstr "Models and capabilities"
+
+msgid "Model list"
+msgstr "Model list"
+
+msgid "One「Header: Value」per line. Can override the default Authorization / Content-Type for x-api-key style services."
+msgstr "One「Header: Value」per line. Can override the default Authorization / Content-Type for x-api-key style services."
+
+msgid "Note: the current URL has no path (such as /v1). Most OpenAI-compatible services need /v1, otherwise requests go to the wrong path."
+msgstr "Note: the current URL has no path (such as /v1). Most OpenAI-compatible services need /v1, otherwise requests go to the wrong path."
+
+msgid "Streaming"
+msgstr "Streaming"
+
+msgid "Test connection"
+msgstr "Test connection"
+
+msgid "Temperature"
+msgstr "Temperature"
+
+msgid "Feature flags"
+msgstr "Feature flags"
+
+msgid "Failed to generate a random key (random_bytes unavailable)."
+msgstr "Failed to generate a random key (random_bytes unavailable)."
+
+msgid "Leave blank to keep the saved key. It uses the same option as Settings → Connectors and is protected by the key encryption experiment."
+msgstr "Leave blank to keep the saved key. It uses the same option as Settings → Connectors and is protected by the key encryption experiment."
+
+msgid "Directory is not writable or the temporary file could not be written"
+msgstr "Directory is not writable or the temporary file could not be written"
+
+msgid "Structured output"
+msgstr "Structured output"
+
+msgid "Caching"
+msgstr "Caching"
+
+msgid "Web search"
+msgstr "Web search"
+
+msgid "Aggregators / gateways"
+msgstr "Aggregators / gateways"
+
+msgid "Capabilities"
+msgstr "Capabilities"
+
+msgid "Custom / enter manually"
+msgstr "Custom / enter manually"
+
+msgid "Custom request headers"
+msgstr "Custom request headers"
+
+msgid "Vision"
+msgstr "Vision"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video generation"
+msgstr "Video generation"
+
+msgid "Settings saved."
+msgstr "Settings saved."
+
+msgid "Speech generation"
+msgstr "Speech generation"
+
+msgid "Could not read wp-config.php; check file permissions."
+msgstr "Could not read wp-config.php; check file permissions."
+
+msgid "Timeout (seconds)"
+msgstr "Timeout (seconds)"
+
+msgid "Input modalities"
+msgstr "Input modalities"
+
+msgid "Output modalities"
+msgstr "Output modalities"
+
+msgid "No model data yet. Click「Detect available models」to start."
+msgstr "No model data yet. Click「Detect available models」to start."
+
+msgid "Connection settings"
+msgstr "Connection settings"
+
+msgid "Selecting a preset fills in the base URL, display name and recommended models; then just enter the API key and click「Detect available models」。Source: models.dev (MIT)."
+msgstr "Selecting a preset fills in the base URL, display name and recommended models; then just enter the API key and click「Detect available models」。Source: models.dev (MIT)."
+
+msgid "Music generation"
+msgstr "Music generation"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Off by default. Only when checked will saving settings generate WP_SECRETS_KEY in wp-config.php in the official format, so the AI plugin can store API keys encrypted; when unchecked the plugin never touches wp-config.php. Existing keys are neither deleted nor overwritten."
+msgstr "Off by default. Only when checked will saving settings generate WP_SECRETS_KEY in wp-config.php in the official format, so the AI plugin can store API keys encrypted; when unchecked the plugin never touches wp-config.php. Existing keys are neither deleted nor overwritten."
+
+msgid "(full list; Image = image generation)"
+msgstr "(full list; Image = image generation)"
+
+msgid "The /models endpoint did not return a valid model list."
+msgstr "The /models endpoint did not return a valid model list."
+
+msgid "The OpenAI-compatible provider has no API base URL configured."
+msgstr "The OpenAI-compatible provider has no API base URL configured."
+
+msgid "No model list found in the response (data field): "
+msgstr "No model list found in the response (data field): "
+
+msgid "The base URL must use http or https."
+msgstr "The base URL must use http or https."
+
+msgid "Initialized %d models from the endpoint; all manual changes were cleared."
+msgstr "Initialized %d models from the endpoint; all manual changes were cleared."
+
+msgid "Endpoint returned HTTP %d: %s"
+msgstr "Endpoint returned HTTP %d: %s"
+
+msgid "The endpoint did not return valid JSON: "
+msgstr "The endpoint did not return valid JSON: "
+
+msgid "The endpoint returned an empty model list."
+msgstr "The endpoint returned an empty model list."
+
+msgid "Permission denied."
+msgstr "Permission denied."
+
+msgid "The server returned HTTP %d."
+msgstr "The server returned HTTP %d."
+
+msgid "Detection complete: %d models found."
+msgstr "Detection complete: %d models found."
+
+msgid "Please enter the API base URL first."
+msgstr "Please enter the API base URL first."
+
+msgid "Please enter the API base URL."
+msgstr "Please enter the API base URL."
+
+msgid "Request failed: "
+msgstr "Request failed: "
+
+msgid "Connected: %d models found. Connection settings were saved as well."
+msgstr "Connected: %d models found. Connection settings were saved as well."
+
+msgid "Interface language"
+msgstr "Interface language"
+
+msgid "Follow WordPress"
+msgstr "Follow WordPress"
+
+msgid "Simplified Chinese"
+msgstr "Simplified Chinese"
+
+msgid "Traditional Chinese"
+msgstr "Traditional Chinese"
+
+msgid "English"
+msgstr "English"
+
+msgid "Changes take effect after saving and reloading the page."
+msgstr "Changes take effect after saving and reloading the page."
+
+msgid "Anthropic protocol"
+msgstr "Anthropic protocol"
+
+msgid "Compatibility patch modules"
+msgstr "Compatibility patch modules"
+
+msgid "Patches are optional and can be disabled per module or per preset."
+msgstr "Patches are optional and can be disabled per module or per preset."
+
+msgid "Disabled presets (comma-separated)"
+msgstr "Disabled presets (comma-separated)"
+
+msgid "Enable patch debug log (keys are never recorded)"
+msgstr "Enable patch debug log (keys are never recorded)"
+
+msgid "Clear log"
+msgstr "Clear log"
+
+msgid "No patch activity recorded."
+msgstr "No patch activity recorded."
+
+msgid "Recent patch activity"
+msgstr "Recent patch activity"
+
+msgid "Module"
+msgstr "Module"
+
+msgid "Enable"
+msgstr "Enable"
+
+msgid "AI Pool"
+msgstr "AI Pool"
+
+msgid "AI Pool — routing and failover"
+msgstr "AI Pool — routing and failover"
+
+msgid "Configure multiple accounts. The list order is the priority: enabled accounts are tried from top to bottom, and the next candidate is used when a request fails with a retryable error."
+msgstr "Configure multiple accounts. The list order is the priority: enabled accounts are tried from top to bottom, and the next candidate is used when a request fails with a retryable error."
+
+msgid "Accounts"
+msgstr "Accounts"
+
+msgid "Accounts (top = highest priority)"
+msgstr "Accounts (top = highest priority)"
+
+msgid "Higher rows have higher priority. Disable an account to keep its settings without using it. Changes are saved when you click「Save pool settings」."
+msgstr "Higher rows have higher priority. Disable an account to keep its settings without using it. Changes are saved when you click「Save pool settings」."
+
+msgid "Priority is the order of these cards. The first enabled account is the primary account and is mirrored to the core Connectors card. Requests are tried in this order; failed accounts enter a cooldown and are moved to the end of the fallback chain."
+msgstr "Priority is the order of these cards. The first enabled account is the primary account and is mirrored to the core Connectors card. Requests are tried in this order; failed accounts enter a cooldown and are moved to the end of the fallback chain."
+
+msgid "+ Add account"
+msgstr "+ Add account"
+
+msgid "Selection strategy"
+msgstr "Selection strategy"
+
+msgid "Priority (top account first)"
+msgstr "Priority (top account first)"
+
+msgid "Round-robin (spread requests across accounts)"
+msgstr "Round-robin (spread requests across accounts)"
+
+msgid "Round-robin rotates the starting account between requests; it never sends one prompt to multiple models in parallel."
+msgstr "Round-robin rotates the starting account between requests; it never sends one prompt to multiple models in parallel."
+
+msgid "Max attempts per request"
+msgstr "Max attempts per request"
+
+msgid "How many candidates may be tried for one request (1–5). Includes the primary candidate."
+msgstr "How many candidates may be tried for one request (1–5). Includes the primary candidate."
+
+msgid "Cooldown after failure (seconds)"
+msgstr "Cooldown after failure (seconds)"
+
+msgid "Failed accounts are moved to the back of the chain for this long. 401/403 always cool down for at least 10 minutes; 429 for at least 60 seconds."
+msgstr "Failed accounts are moved to the back of the chain for this long. 401/403 always cool down for at least 10 minutes; 429 for at least 60 seconds."
+
+msgid "Retry behaviour"
+msgstr "Retry behaviour"
+
+msgid "Switch account on network errors / timeouts"
+msgstr "Switch account on network errors / timeouts"
+
+msgid "Also switch on 400/422 (usually a prompt or parameter problem)"
+msgstr "Also switch on 400/422 (usually a prompt or parameter problem)"
+
+msgid "Failover HTTP statuses"
+msgstr "Failover HTTP statuses"
+
+msgid "Comma-separated. 5xx are always retried. Common values: 401, 402, 403, 404, 408, 409, 429, 500, 502, 503, 504."
+msgstr "Comma-separated. 5xx are always retried. Common values: 401, 402, 403, 404, 408, 409, 429, 500, 502, 503, 504."
+
+msgid "Recent routing activity"
+msgstr "Recent routing activity"
+
+msgid "The last 20 attempts, newest first. API keys and request/response bodies are never logged."
+msgstr "The last 20 attempts, newest first. API keys and request/response bodies are never logged."
+
+msgid "No routing activity yet."
+msgstr "No routing activity yet."
+
+msgid "Time"
+msgstr "Time"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Attempt"
+msgstr "Attempt"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Time (ms)"
+msgstr "Time (ms)"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Clear the log when saving"
+msgstr "Clear the log when saving"
+
+msgid "Save pool settings"
+msgstr "Save pool settings"
+
+msgid "Pool settings saved."
+msgstr "Pool settings saved."
+
+msgid "Primary"
+msgstr "Primary"
+
+msgid "Protocol"
+msgstr "Protocol"
+
+msgid "OpenAI compatible"
+msgstr "OpenAI compatible"
+
+msgid "Anthropic messages"
+msgstr "Anthropic messages"
+
+msgid "Manual models (only in manual model mode)"
+msgstr "Manual models (only in manual model mode)"
+
+msgid "Detect models"
+msgstr "Detect models"
+
+msgid "Account models: %1$d. Last detection: %2$s."
+msgstr "Account models: %1$d. Last detection: %2$s."
+
+msgid "never"
+msgstr "never"
+
+msgid "Cooling down for %d seconds."
+msgstr "Cooling down for %d seconds."
+
+msgid "Last error: %s"
+msgstr "Last error: %s"
+
+msgid "Last success: %s"
+msgstr "Last success: %s"
+
+msgid "The saved key cannot be decrypted (WP_SECRETS_KEY changed?). Re-enter it."
+msgstr "The saved key cannot be decrypted (WP_SECRETS_KEY changed?). Re-enter it."
+
+msgid "Saved key: %s (leave blank to keep)"
+msgstr "Saved key: %s (leave blank to keep)"
+
+msgid "Paste the API key"
+msgstr "Paste the API key"
+
+msgid "Paste the API key, e.g. sk-..."
+msgstr "Paste the API key, e.g. sk-..."
+
+msgid "Account name"
+msgstr "Account name"
+
+msgid "Working…"
+msgstr "Working…"
+
+msgid "Request failed."
+msgstr "Request failed."
+
+msgid "Remove this account?"
+msgstr "Remove this account?"
+
+msgid "This is the last account. Removing it disconnects the connector. Continue?"
+msgstr "This is the last account. Removing it disconnects the connector. Continue?"
+
+msgid "Remove this account? Its detected models and health history will be deleted."
+msgstr "Remove this account? Its detected models and health history will be deleted."
+
+msgid "This is the last account. Removing it disconnects the plugin from WordPress AI. Continue?"
+msgstr "This is the last account. Removing it disconnects the plugin from WordPress AI. Continue?"
+
+msgid "Saving and testing…"
+msgstr "Saving and testing…"
+
+msgid "Detecting models…"
+msgstr "Detecting models…"
+
+msgid "Unknown error"
+msgstr "Unknown error"
+
+msgid "Protocol filled from the preset."
+msgstr "Protocol filled from the preset."
+
+msgid "Connected: %d models found."
+msgstr "Connected: %d models found."
+
+msgid "Detection complete: %d models found for this account."
+msgstr "Detection complete: %d models found for this account."
+
+msgid "Could not save this account."
+msgstr "Could not save this account."
+
+msgid "Primary account connection"
+msgstr "Primary account connection"
+
+msgid "These fields edit the primary (first enabled) account. To add more accounts, reorder them, or configure failover, open the AI Pool page."
+msgstr "These fields edit the primary (first enabled) account. To add more accounts, reorder them, or configure failover, open the AI Pool page."
+
+msgid "AI Pool: accounts, priority & failover"
+msgstr "AI Pool: accounts, priority & failover"
+
+msgid "%1$d account(s) configured, %2$d enabled. The primary account below is the first enabled account; additional accounts and the routing strategy are managed on the AI Pool page."
+msgstr "%1$d account(s) configured, %2$d enabled. The primary account below is the first enabled account; additional accounts and the routing strategy are managed on the AI Pool page."
+
+msgid "Fallback models"
+msgstr "Fallback models"
+
+msgid "If this model fails with a retryable error, try these model IDs next. Use「account-id:model-id」to pin a specific account. The accounts that provide the same model are always tried first."
+msgstr "If this model fails with a retryable error, try these model IDs next. Use「account-id:model-id」to pin a specific account. The accounts that provide the same model are always tried first."
+
+msgid "This account provides the model"
+msgstr "This account provides the model"
+
+msgid "No detected account provides this model yet; the primary account is used."
+msgstr "No detected account provides this model yet; the primary account is used."
+
+msgid "Primary only"
+msgstr "Primary only"
+
+msgid "Move up"
+msgstr "Move up"
+
+msgid "Move down"
+msgstr "Move down"
+
+msgid "Remove"
+msgstr "Remove"
+
+msgid "WP_SECRETS_KEY is not defined, so additional account keys are stored in plain text (the same as WordPress connectors without the key-encryption experiment). Enable「API Key encryption」on the main settings page to encrypt them."
+msgstr "WP_SECRETS_KEY is not defined, so additional account keys are stored in plain text (the same as WordPress connectors without the key-encryption experiment). Enable「API Key encryption」on the main settings page to encrypt them."
+
+msgid "AI Pool settings saved."
+msgstr "AI Pool settings saved."
+
+msgid "Weight (round-robin)"
+msgstr "Weight (round-robin)"
+
+msgid "Preferred account"
+msgstr "Preferred account"
+
+msgid "Automatic (priority / round-robin)"
+msgstr "Automatic (priority / round-robin)"
+
+msgid "Clear cooldown"
+msgstr "Clear cooldown"
+
+msgid "Cooldown cleared."
+msgstr "Cooldown cleared."
+
+msgid "Route diagnostics (no network)"
+msgstr "Route diagnostics (no network)"
+
+msgid "Preview the candidate chain without sending any request. Tick accounts under「Simulate failures」to see what happens when they are unavailable."
+msgstr "Preview the candidate chain without sending any request. Tick accounts under「Simulate failures」to see what happens when they are unavailable."
+
+msgid "Choose a model…"
+msgstr "Choose a model…"
+
+msgid "Run diagnostic"
+msgstr "Run diagnostic"
+
+msgid "Test all accounts"
+msgstr "Test all accounts"
+
+msgid "Simulate failures"
+msgstr "Simulate failures"
+
+msgid "Building the candidate chain…"
+msgstr "Building the candidate chain…"
+
+msgid "No candidates. Check that the model and its accounts are enabled."
+msgstr "No candidates. Check that the model and its accounts are enabled."
+
+msgid "Testing accounts…"
+msgstr "Testing accounts…"
+
+msgid "healthy"
+msgstr "healthy"
+
+msgid "cooling %d s"
+msgstr "cooling %d s"
+
+msgid "Candidate chain"
+msgstr "Candidate chain"
+
+msgid "Account test results"
+msgstr "Account test results"
+
+msgid "Simulated failures: "
+msgstr "Simulated failures: "
+
+msgid "disabled"
+msgstr "disabled"
+
+msgid "%s: not detected in the catalog yet."
+msgstr "%s: not detected in the catalog yet."
+
+msgid "%1$s is missing %2$s."
+msgstr "%1$s is missing %2$s."
+
+msgid "The preferred account does not currently provide this model (or is disabled), so the pin is ignored."
+msgstr "The preferred account does not currently provide this model (or is disabled), so the pin is ignored."
+
+msgid "%s uses a different protocol and will be skipped."
+msgstr "%s uses a different protocol and will be skipped."
+
+msgid "Relative cost"
+msgstr "Relative cost"
+
+msgid "Cost (cheapest account first)"
+msgstr "Cost (cheapest account first)"
+
+msgid "Hedge timeout (seconds)"
+msgstr "Hedge timeout (seconds)"
+
+msgid "0 = off. The first candidate is given this timeout; if it does not answer, the next candidate starts immediately. This is a timeout-based hedge, not parallel racing."
+msgstr "0 = off. The first candidate is given this timeout; if it does not answer, the next candidate starts immediately. This is a timeout-based hedge, not parallel racing."
+
+msgid "Feature pools"
+msgstr "Feature pools"
+
+msgid "A pool exposes a virtual model (alexblair_ai_failover_pool_<id>) that limits routing to the selected accounts and maps to one real model. Pick the virtual model per feature in the WordPress AI Developer Tools to give each feature its own pool."
+msgstr "A pool exposes a virtual model (alexblair_ai_failover_pool_<id>) that limits routing to the selected accounts and maps to one real model. Pick the virtual model per feature in the WordPress AI Developer Tools to give each feature its own pool."
+
+msgid "+ Add pool"
+msgstr "+ Add pool"
+
+msgid "Pool name"
+msgstr "Pool name"
+
+msgid "Real model"
+msgstr "Real model"
+
+msgid "Accounts (empty = all enabled)"
+msgstr "Accounts (empty = all enabled)"
+
+msgid "Custom mode: enter the base URL manually; you can click「Test connection」to verify."
+msgstr "Custom mode: enter the base URL manually; you can click「Test connection」to verify."
+
+msgid "Connection failed."
+msgstr "Connection failed."
+
+msgid "Connected: detected %2$d models via %1$s."
+msgstr "Connected: detected %2$d models via %1$s."
+
+msgid "Connected: %d models detected."
+msgstr "Connected: %d models detected."
+
+msgid "Connection failed: %s"
+msgstr "Connection failed: %s"
+
+msgid "Connector settings saved."
+msgstr "Connector settings saved."
+
+msgid "Save failed. Please check the settings."
+msgstr "Save failed. Please check the settings."
+
+msgid "Connector removed."
+msgstr "Connector removed."
+
+msgid "Removal failed."
+msgstr "Removal failed."
+
+msgid "Connected"
+msgstr "Connected"
+
+msgid "Checking…"
+msgstr "Checking…"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Set up"
+msgstr "Set up"
+
+msgid "Header name"
+msgstr "Header name"
+
+msgid "Value"
+msgstr "Value"
+
+msgid "Selecting a preset fills in the base URL, display name and recommended models; just enter the API key. Source: models.dev (MIT)."
+msgstr "Selecting a preset fills in the base URL, display name and recommended models; just enter the API key. Source: models.dev (MIT)."
+
+msgid "API base URL (including /v1)"
+msgstr "API base URL (including /v1)"
+
+msgid "Models are detected automatically after typing; local and private addresses are supported."
+msgstr "Models are detected automatically after typing; local and private addresses are supported."
+
+msgid "Optional. Leave blank to keep the saved key."
+msgstr "Optional. Leave blank to keep the saved key."
+
+msgid "Model selection mode"
+msgstr "Model selection mode"
+
+msgid "Auto-detect all models"
+msgstr "Auto-detect all models"
+
+msgid "Specify models manually"
+msgstr "Specify models manually"
+
+msgid "Detected models (select to enable)"
+msgstr "Detected models (select to enable)"
+
+msgid "Other models"
+msgstr "Other models"
+
+msgid "Comma-separated model IDs not listed above."
+msgstr "Comma-separated model IDs not listed above."
+
+msgid "Advanced options"
+msgstr "Advanced options"
+
+msgid "Timeout (seconds, 5–120)"
+msgstr "Timeout (seconds, 5–120)"
+
+msgid "Disable thinking / reasoning blocks"
+msgstr "Disable thinking / reasoning blocks"
+
+msgid "For reasoning models such as Qwen and DeepSeek-R1."
+msgstr "For reasoning models such as Qwen and DeepSeek-R1."
+
+msgid "Enable R1 message format"
+msgstr "Enable R1 message format"
+
+msgid "Fold the system prompt into the first user message."
+msgstr "Fold the system prompt into the first user message."
+
+msgid "Model supports image input"
+msgstr "Model supports image input"
+
+msgid "Add header"
+msgstr "Add header"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Remove connector"
+msgstr "Remove connector"
+
+msgid "Initialize model parameters?\\n\\nAll manual changes (capabilities, modalities, context window, and enabled/disabled states) will be cleared. The catalog will be rebuilt from the endpoint data only."
+msgstr "Initialize model parameters?\\n\\nAll manual changes (capabilities, modalities, context window, and enabled/disabled states) will be cleared. The catalog will be rebuilt from the endpoint data only."
+
+msgid "Key environment variable: "
+msgstr "Key environment variable: "
+
+msgid "Recommended models: "
+msgstr "Recommended models: "
+
+msgid "Docs: "
+msgstr "Docs: "
+
+msgid "Enabled "
+msgstr "Enabled "
+
+msgid " / Total "
+msgstr " / Total "
+
+msgid "No matching models"
+msgstr "No matching models"

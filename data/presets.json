@@ -1,0 +1,4897 @@
+{
+    "version": "2026-12-10",
+    "source": "models.dev (MIT), snapshot from OpenCode models.json",
+    "presets": [
+        {
+            "id": "alibaba",
+            "name": "Alibaba",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+            "env": [
+                "DASHSCOPE_API_KEY"
+            ],
+            "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
+            "models": [
+                "qvq-max",
+                "qwen3.5-35b-a3b",
+                "qwen3.8-flash",
+                "qwen-vl-plus"
+            ],
+            "model_patches": {
+                "qwen3.5-35b-a3b": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "qwen3.8-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "alibaba-cn",
+            "name": "阿里云百炼（通义千问）",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+            "env": [
+                "DASHSCOPE_API_KEY"
+            ],
+            "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
+            "models": [
+                "qvq-max",
+                "deepseek-v4-pro",
+                "deepseek-r1-distill-qwen-7b",
+                "deepseek-v3-1"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "deepseek",
+            "name": "DeepSeek 深度求索",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.deepseek.com",
+            "env": [
+                "DEEPSEEK_API_KEY"
+            ],
+            "doc": "https://api-docs.deepseek.com/quick_start/pricing",
+            "models": [
+                "deepseek-v4-pro",
+                "deepseek-v4-flash",
+                "deepseek-v4-flash-vision-exp",
+                "deepseek-flash"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek-v4-flash-vision-exp": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "drun",
+            "name": "D.Run",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://chat.d.run/v1",
+            "env": [
+                "DRUN_API_KEY"
+            ],
+            "doc": "https://www.d.run",
+            "models": [
+                "public/deepseek-r1",
+                "public/minimax-m25",
+                "public/deepseek-v3"
+            ],
+            "model_patches": {
+                "public/deepseek-r1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "public/minimax-m25": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_details"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ebcloud",
+            "name": "EBCloud",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://maas-api.ebcloud.com/v1",
+            "env": [
+                "EBCLOUD_API_KEY"
+            ],
+            "doc": "https://docs.ebtech.com/ai/model-api.html",
+            "models": [
+                "GLM-5.1",
+                "DeepSeek-V4-Pro",
+                "DeepSeek-V4-Flash",
+                "Kimi-K2.6"
+            ],
+            "model_patches": {
+                "GLM-5.1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "DeepSeek-V4-Pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "DeepSeek-V4-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "Kimi-K2.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "modelscope",
+            "name": "魔搭 ModelScope",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api-inference.modelscope.cn/v1",
+            "env": [
+                "MODELSCOPE_API_KEY"
+            ],
+            "doc": "https://modelscope.cn/docs/model-service/API-Inference/intro",
+            "models": [
+                "ZhipuAI/GLM-4.5",
+                "ZhipuAI/GLM-4.6",
+                "Qwen/Qwen3-30B-A3B-Thinking-2507",
+                "Qwen/Qwen3-235B-A22B-Thinking-2507"
+            ]
+        },
+        {
+            "id": "moonshotai",
+            "name": "月之暗面 Kimi（国际）",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.moonshot.ai/v1",
+            "env": [
+                "MOONSHOT_API_KEY"
+            ],
+            "doc": "https://platform.moonshot.ai/docs/api/chat",
+            "models": [
+                "kimi-k3.1-pro",
+                "kimi-k2.7-code",
+                "kimi-k2.6",
+                "kimi-k2.7-code-highspeed"
+            ],
+            "model_patches": {
+                "kimi-k3.1-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "moonshotai-cn",
+            "name": "月之暗面 Kimi（中国）",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.moonshot.cn/v1",
+            "env": [
+                "MOONSHOT_API_KEY"
+            ],
+            "doc": "https://platform.moonshot.cn/docs/api/chat",
+            "models": [
+                "kimi-k3.1-pro",
+                "kimi-k2.7-code",
+                "kimi-k2.6",
+                "kimi-k2.7-code-highspeed"
+            ],
+            "model_patches": {
+                "kimi-k3.1-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "qihang-ai",
+            "name": "启航 QiHang",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.qhaigc.net/v1",
+            "env": [
+                "QIHANG_API_KEY"
+            ],
+            "doc": "https://www.qhaigc.net/docs",
+            "models": [
+                "gpt-5-mini",
+                "gpt-5.2",
+                "claude-sonnet-4-5-20250929",
+                "gemini-2.5-flash"
+            ]
+        },
+        {
+            "id": "qiniu-ai",
+            "name": "七牛云 AI",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.qnaigc.com/v1",
+            "env": [
+                "QINIU_API_KEY"
+            ],
+            "doc": "https://developer.qiniu.com/aitokenapi",
+            "models": [
+                "doubao-1.5-pro-32k",
+                "claude-4.1-opus",
+                "claude-4.5-opus",
+                "deepseek-r1-0528"
+            ]
+        },
+        {
+            "id": "sensenova",
+            "name": "商汤 SenseNova",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://token.sensenova.cn/v1",
+            "env": [
+                "SENSENOVA_API_KEY"
+            ],
+            "doc": "https://platform.sensenova.cn/docs",
+            "models": [
+                "deepseek-v4-pro",
+                "deepseek-v4-flash",
+                "deepseek-v4.1-flash",
+                "sensenova-6.8-flash-lite"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "siliconflow",
+            "name": "硅基流动 SiliconFlow（国际）",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.siliconflow.com/v1",
+            "env": [
+                "SILICONFLOW_API_KEY"
+            ],
+            "doc": "https://cloud.siliconflow.com/models",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.1",
+                "zai-org/GLM-5",
+                "zai-org/GLM-5V-Turbo"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5V-Turbo": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "siliconflow-cn",
+            "name": "硅基流动 SiliconFlow（中国）",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.siliconflow.cn/v1",
+            "env": [
+                "SILICONFLOW_CN_API_KEY"
+            ],
+            "doc": "https://cloud.siliconflow.com/models",
+            "models": [
+                "zai-org/GLM-4.5V",
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-4.5-Air"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "stepfun",
+            "name": "阶跃星辰 StepFun",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.stepfun.com/v1",
+            "env": [
+                "STEPFUN_API_KEY"
+            ],
+            "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
+            "models": [
+                "step-3.5-flash-2603",
+                "step-5-preview",
+                "step-3.5-flash",
+                "step-3.7-flash"
+            ],
+            "model_patches": {
+                "step-3.5-flash-2603": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-5-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.5-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.7-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "stepfun-ai",
+            "name": "StepFun (Global)",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.stepfun.ai/v1",
+            "env": [
+                "STEPFUN_API_KEY"
+            ],
+            "doc": "https://platform.stepfun.ai/docs/en/overview/concept",
+            "models": [
+                "step-3.5-flash-2603",
+                "step-5-preview",
+                "step-3.5-flash",
+                "step-3.7-flash"
+            ],
+            "model_patches": {
+                "step-3.5-flash-2603": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-5-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.5-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.7-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "volcengine",
+            "name": "火山引擎方舟（豆包）",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+            "env": [
+                "ARK_API_KEY"
+            ],
+            "doc": "https://www.volcengine.com/docs/82379/1330310",
+            "models": [
+                "doubao-seed-2-0-code-preview-260215",
+                "glm-5-3-flash-260828",
+                "doubao-seed-character-260628",
+                "glm-5-2-260617"
+            ],
+            "model_patches": {
+                "glm-5-3-flash-260828": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "doubao-seed-character-260628": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "glm-5-2-260617": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "xiaomi",
+            "name": "Xiaomi",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.xiaomimimo.com/v1",
+            "env": [
+                "XIAOMI_API_KEY"
+            ],
+            "doc": "https://platform.xiaomimimo.com/#/docs",
+            "models": [
+                "mimo-v2.6-pro",
+                "mimo-v2.6-pro-ultraspeed",
+                "mimo-v2.5",
+                "mimo-v2.6-flash"
+            ],
+            "model_patches": {
+                "mimo-v2.6-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "mimo-v2.6-pro-ultraspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "mimo-v2.6-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "zai",
+            "name": "Z.AI",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://api.z.ai/api/paas/v4",
+            "env": [
+                "ZHIPU_API_KEY"
+            ],
+            "doc": "https://docs.z.ai/guides/overview/pricing",
+            "models": [
+                "glm-4.6",
+                "glm-4.6v-flash",
+                "glm-5",
+                "glm-4.6v"
+            ],
+            "model_patches": {
+                "glm-4.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "glm-4.6v-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "glm-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "glm-4.6v": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "zhipuai",
+            "name": "智谱 GLM",
+            "group": "domestic",
+            "protocol": "openai",
+            "base_url": "https://open.bigmodel.cn/api/paas/v4",
+            "env": [
+                "ZHIPU_API_KEY"
+            ],
+            "doc": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+            "models": [
+                "glm-4.6",
+                "glm-4.6v-flash",
+                "glm-5",
+                "glm-4.6v"
+            ],
+            "model_patches": {
+                "glm-4.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "glm-4.6v-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "glm-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "glm-4.6v": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "alibaba-coding-plan",
+            "name": "Alibaba Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://coding-intl.dashscope.aliyuncs.com/v1",
+            "env": [
+                "ALIBABA_CODING_PLAN_API_KEY"
+            ],
+            "doc": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
+            "models": [
+                "glm-5",
+                "MiniMax-M2.5",
+                "qwen3.6-plus",
+                "qwen3-coder-plus"
+            ],
+            "model_patches": {
+                "glm-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "MiniMax-M2.5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "alibaba-coding-plan-cn",
+            "name": "阿里云百炼 Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://coding.dashscope.aliyuncs.com/v1",
+            "env": [
+                "ALIBABA_CODING_PLAN_API_KEY"
+            ],
+            "doc": "https://help.aliyun.com/zh/model-studio/coding-plan",
+            "models": [
+                "glm-5",
+                "MiniMax-M2.5",
+                "qwen3.6-plus",
+                "qwen3-coder-plus"
+            ],
+            "model_patches": {
+                "glm-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "MiniMax-M2.5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "alibaba-token-plan",
+            "name": "Alibaba Token Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+            "env": [
+                "ALIBABA_TOKEN_PLAN_API_KEY"
+            ],
+            "doc": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
+            "models": [
+                "deepseek-v4-pro",
+                "kimi-k2.7-code",
+                "deepseek-v4-pro-0813",
+                "qwen3.8-flash"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "qwen3.8-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "alibaba-token-plan-cn",
+            "name": "Alibaba Token Plan (China)",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+            "env": [
+                "ALIBABA_TOKEN_PLAN_API_KEY"
+            ],
+            "doc": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
+            "models": [
+                "deepseek-v4-pro",
+                "kimi-k2.7-code",
+                "deepseek-v4-pro-0813",
+                "qwen3.8-flash"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "qwen3.8-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "kimi-code-plan-cn",
+            "name": "Kimi For Coding（中国）",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.kimi.com/coding/v1",
+            "env": [
+                "KIMI_API_KEY"
+            ],
+            "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+            "models": [
+                "k3-256k",
+                "k3.1-pro-highspeed",
+                "kimi-for-coding-highspeed",
+                "k3"
+            ],
+            "model_patches": {
+                "k3-256k": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "k3.1-pro-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-for-coding-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "k3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "kimi-code-plan-global",
+            "name": "Kimi For Coding (kimi.ai)",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.kimi.ai/coding/v1",
+            "env": [
+                "KIMI_API_KEY"
+            ],
+            "doc": "https://www.kimi.ai/code/docs/en/kimi-code/models.html",
+            "models": [
+                "k3-256k",
+                "k3.1-pro-highspeed",
+                "kimi-for-coding-highspeed",
+                "k3"
+            ],
+            "model_patches": {
+                "k3-256k": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "k3.1-pro-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-for-coding-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "k3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "kuae-cloud-coding-plan",
+            "name": "KUAE Cloud Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://coding-plan-endpoint.kuaecloud.net/v1",
+            "env": [
+                "KUAE_API_KEY"
+            ],
+            "doc": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/",
+            "models": [
+                "GLM-4.7"
+            ],
+            "model_patches": {
+                "GLM-4.7": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "scnet-token-plan",
+            "name": "国家超算互联网 SCNet",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.scnet.cn/api/llm/v1",
+            "env": [
+                "SCNET_API_KEY"
+            ],
+            "doc": "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html",
+            "models": [
+                "DeepSeek-V4-Pro-0813",
+                "MiniMax-M3",
+                "GLM-5.3-Flash",
+                "GLM-5.1"
+            ],
+            "model_patches": {
+                "DeepSeek-V4-Pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "MiniMax-M3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "GLM-5.1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "stepfun-ai-step-plan",
+            "name": "StepFun Step Plan (Global)",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.stepfun.ai/step_plan/v1",
+            "env": [
+                "STEPFUN_API_KEY"
+            ],
+            "doc": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
+            "models": [
+                "step-3.5-flash-2603",
+                "step-5-preview",
+                "step-3.5-flash",
+                "step-3.7-flash"
+            ],
+            "model_patches": {
+                "step-3.5-flash-2603": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-5-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.5-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.7-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "stepfun-step-plan",
+            "name": "StepFun Step Plan (China)",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.stepfun.com/step_plan/v1",
+            "env": [
+                "STEPFUN_API_KEY"
+            ],
+            "doc": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
+            "models": [
+                "step-3.5-flash-2603",
+                "step-5-preview",
+                "step-3.5-flash",
+                "step-3.7-flash"
+            ],
+            "model_patches": {
+                "step-3.5-flash-2603": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-5-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.5-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "step-3.7-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "tencent-coding-plan",
+            "name": "腾讯云 Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.lkeap.cloud.tencent.com/coding/v3",
+            "env": [
+                "TENCENT_CODING_PLAN_API_KEY"
+            ],
+            "doc": "https://cloud.tencent.com/document/product/1772/128947",
+            "models": [
+                "tc-code-latest",
+                "hunyuan-2.0-thinking",
+                "hunyuan-2.0-instruct",
+                "hunyuan-turbos"
+            ]
+        },
+        {
+            "id": "tencent-token-plan",
+            "name": "腾讯云 Token Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.lkeap.cloud.tencent.com/plan/v3",
+            "env": [
+                "TENCENT_TOKEN_PLAN_API_KEY"
+            ],
+            "doc": "https://cloud.tencent.com/document/product/1823/130060",
+            "models": [
+                "hy3",
+                "hy4",
+                "hy4-preview"
+            ],
+            "model_patches": {
+                "hy3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "hy4": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "hy4-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "tencent-tokenhub",
+            "name": "Tencent TokenHub",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://tokenhub.tencentmaas.com/v1",
+            "env": [
+                "TENCENT_TOKENHUB_API_KEY"
+            ],
+            "doc": "https://cloud.tencent.com/document/product/1823/130050",
+            "models": [
+                "hy3-preview",
+                "hy3",
+                "hy4",
+                "hy4-preview"
+            ],
+            "model_patches": {
+                "hy3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "hy4": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "hy4-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "tokengo",
+            "name": "TokenGo",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.tokengo.com/v1",
+            "env": [
+                "TOKENGO_API_KEY"
+            ],
+            "doc": "https://www.tokengo.com/docs",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-v3.2",
+                "deepseek/deepseek-v3.1"
+            ]
+        },
+        {
+            "id": "tokenrouter",
+            "name": "TokenRouter",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.tokenrouter.com/v1",
+            "env": [
+                "TOKENROUTER_API_KEY"
+            ],
+            "doc": "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/",
+            "models": [
+                "z-ai/glm-5.3-free"
+            ],
+            "model_patches": {
+                "z-ai/glm-5.3-free": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "umans-ai-coding-plan",
+            "name": "Umans AI Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.code.umans.ai/v1",
+            "env": [
+                "UMANS_AI_CODING_PLAN_API_KEY"
+            ],
+            "doc": "https://app.umans.ai/offers/code/docs",
+            "models": [
+                "umans-flash",
+                "umans-glm-5.3-flash",
+                "umans-deepseek-v4.1-flash-1017",
+                "umans-glm-5.3"
+            ],
+            "model_patches": {
+                "umans-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "umans-glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "umans-deepseek-v4.1-flash-1017": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "umans-glm-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "volcengine-coding-plan",
+            "name": "火山引擎方舟 Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://ark.cn-beijing.volces.com/api/coding/v3",
+            "env": [
+                "ARK_CODING_PLAN_API_KEY"
+            ],
+            "doc": "https://www.volcengine.com/docs/82379/1928261",
+            "models": [
+                "deepseek-v4-pro",
+                "kimi-k2.7-code",
+                "minimax-m3",
+                "deepseek-v4-flash"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "xiaomi-token-plan-ams",
+            "name": "Xiaomi Token Plan (Europe)",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://token-plan-ams.xiaomimimo.com/v1",
+            "env": [
+                "XIAOMI_API_KEY"
+            ],
+            "doc": "https://platform.xiaomimimo.com/#/docs",
+            "models": [
+                "mimo-v2.6-pro",
+                "mimo-v2.6-flash",
+                "mimo-v2.5-pro",
+                "mimo-v2.5"
+            ],
+            "model_patches": {
+                "mimo-v2.6-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "mimo-v2.6-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "xiaomi-token-plan-cn",
+            "name": "小米 MiMo（中国）",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://token-plan-cn.xiaomimimo.com/v1",
+            "env": [
+                "XIAOMI_API_KEY"
+            ],
+            "doc": "https://platform.xiaomimimo.com/#/docs",
+            "models": [
+                "mimo-v2.6-pro",
+                "mimo-v2.5",
+                "mimo-v2.6-flash",
+                "mimo-v2.5-pro"
+            ],
+            "model_patches": {
+                "mimo-v2.6-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "mimo-v2.6-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "xiaomi-token-plan-sgp",
+            "name": "Xiaomi Token Plan (Singapore)",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://token-plan-sgp.xiaomimimo.com/v1",
+            "env": [
+                "XIAOMI_API_KEY"
+            ],
+            "doc": "https://platform.xiaomimimo.com/#/docs",
+            "models": [
+                "mimo-v2.6-pro",
+                "mimo-v2.6-flash",
+                "mimo-v2.5-pro",
+                "mimo-v2.5"
+            ],
+            "model_patches": {
+                "mimo-v2.6-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "mimo-v2.6-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "zai-coding-plan",
+            "name": "智谱 Z.AI Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://api.z.ai/api/coding/paas/v4",
+            "env": [
+                "ZHIPU_API_KEY"
+            ],
+            "doc": "https://docs.z.ai/devpack/overview",
+            "models": [
+                "glm-5.2-highspeed",
+                "glm-5-turbo",
+                "glm-5.3-flash",
+                "glm-5.2"
+            ],
+            "model_patches": {
+                "glm-5.2-highspeed": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "glm-5-turbo": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "glm-5.2": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "zhipuai-coding-plan",
+            "name": "Zhipu AI Coding Plan",
+            "group": "plan",
+            "protocol": "openai",
+            "base_url": "https://open.bigmodel.cn/api/coding/paas/v4",
+            "env": [
+                "ZHIPU_API_KEY"
+            ],
+            "doc": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+            "models": [
+                "glm-4.6v",
+                "glm-5.3-flash",
+                "glm-5.3-highspeed",
+                "glm-5.3"
+            ],
+            "model_patches": {
+                "glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "glm-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "freemodel",
+            "name": "FreeModel",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://cc.freemodel.dev/v1",
+            "env": [
+                "FREEMODEL_API_KEY"
+            ],
+            "doc": "https://freemodel.dev",
+            "models": [
+                "gpt-5.4",
+                "gpt-5.4-mini",
+                "claude-opus-4-7",
+                "gpt-5.3-codex"
+            ]
+        },
+        {
+            "id": "minimax",
+            "name": "MiniMax (minimax.io)",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://api.minimax.io/anthropic/v1",
+            "env": [
+                "MINIMAX_API_KEY"
+            ],
+            "doc": "https://platform.minimax.io/docs/guides/quickstart",
+            "models": [
+                "MiniMax-M2.5-highspeed",
+                "MiniMax-M2.1",
+                "MiniMax-M2.7-highspeed",
+                "MiniMax-M3"
+            ],
+            "model_patches": {
+                "MiniMax-M3": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "minimax-cn",
+            "name": "MiniMax (minimax.cn)",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://api.minimax.cn/anthropic/v1",
+            "env": [
+                "MINIMAX_API_KEY"
+            ],
+            "doc": "https://platform.minimaxi.com/docs/guides/quickstart",
+            "models": [
+                "MiniMax-M2.5-highspeed",
+                "MiniMax-M2.1",
+                "MiniMax-M2.7-highspeed",
+                "MiniMax-M3"
+            ],
+            "model_patches": {
+                "MiniMax-M3": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "minimax-cn-coding-plan",
+            "name": "MiniMax Token Plan (minimax.cn)",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://api.minimax.cn/anthropic/v1",
+            "env": [
+                "MINIMAX_API_KEY"
+            ],
+            "doc": "https://platform.minimaxi.com/docs/token-plan/intro",
+            "models": [
+                "MiniMax-M2.5-highspeed",
+                "MiniMax-M2.1",
+                "MiniMax-M2.7-highspeed",
+                "MiniMax-M3"
+            ],
+            "model_patches": {
+                "MiniMax-M3": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "minimax-coding-plan",
+            "name": "MiniMax Token Plan (minimax.io)",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://api.minimax.io/anthropic/v1",
+            "env": [
+                "MINIMAX_API_KEY"
+            ],
+            "doc": "https://platform.minimax.io/docs/token-plan/intro",
+            "models": [
+                "MiniMax-M2.5-highspeed",
+                "MiniMax-M2.1",
+                "MiniMax-M2.7-highspeed",
+                "MiniMax-M3"
+            ],
+            "model_patches": {
+                "MiniMax-M3": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "subconscious",
+            "name": "Subconscious",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://api.subconscious.dev/v1",
+            "env": [
+                "SUBCONSCIOUS_API_KEY"
+            ],
+            "doc": "https://docs.subconscious.dev",
+            "models": [
+                "subconscious/deepseek-v4.1-flash-marathon",
+                "subconscious/glm-5.3-marathon"
+            ]
+        },
+        {
+            "id": "thinkingmachines",
+            "name": "Thinking Machines",
+            "group": "anthropic",
+            "protocol": "anthropic",
+            "base_url": "https://tinker.thinkingmachines.dev/services/tinker-prod/anthropic/api/v1",
+            "env": [
+                "TINKER_API_KEY"
+            ],
+            "doc": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
+            "models": [
+                "zai-org/GLM-5.3-Flash:peft:262144",
+                "zai-org/GLM-5.3:peft:262144",
+                "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:peft:262144",
+                "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+            ]
+        },
+        {
+            "id": "agentrouter",
+            "name": "AgentRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://agentrouter.org/v1",
+            "env": [
+                "AGENTROUTER_API_KEY"
+            ],
+            "doc": "https://agentrouter.org/docs/opencode.html",
+            "models": [
+                "claude-opus-5",
+                "deepseek-v4-flash",
+                "gpt-5.6-sol",
+                "claude-opus-4-8"
+            ]
+        },
+        {
+            "id": "ai-router",
+            "name": "AI-ROUTER",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.ai-router.dev/v1",
+            "env": [
+                "AI_ROUTER_API_KEY"
+            ],
+            "doc": "https://ai-router.dev/openai-compatible-api-gateway/",
+            "models": [
+                "gpt-5.6-terra",
+                "gpt-5.6-luna",
+                "gpt-5.4",
+                "gpt-5.6-sol"
+            ]
+        },
+        {
+            "id": "bothub",
+            "name": "Bothub",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://openai.bothub.ru/v1",
+            "env": [
+                "BOTHUB_API_KEY"
+            ],
+            "doc": "https://bothub.ru/models",
+            "models": [
+                "muse-spark-1.3-contributor",
+                "deepseek-v4-pro-0813",
+                "gpt-5.6-luna",
+                "glm-5.3-flash"
+            ]
+        },
+        {
+            "id": "dinference",
+            "name": "DInference",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.dinference.com/v1",
+            "env": [
+                "DINFERENCE_API_KEY"
+            ],
+            "doc": "https://dinference.com",
+            "models": [
+                "gpt-oss-120b",
+                "glm-5",
+                "glm-5.2",
+                "minimax-m2.5"
+            ],
+            "model_patches": {
+                "glm-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "fastrouter",
+            "name": "FastRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://go.fastrouter.ai/api/v1",
+            "env": [
+                "FASTROUTER_API_KEY"
+            ],
+            "doc": "https://fastrouter.ai/models",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "sarvam/sarvam-105b",
+                "bytedance/seedance-2",
+                "x-ai/grok-4.3"
+            ]
+        },
+        {
+            "id": "github-copilot",
+            "name": "GitHub Copilot",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.githubcopilot.com",
+            "env": [
+                "GITHUB_TOKEN"
+            ],
+            "doc": "https://docs.github.com/en/copilot",
+            "models": [
+                "gpt-5-mini",
+                "gpt-5.6-terra",
+                "kimi-k2.7-code",
+                "grok-4.5"
+            ]
+        },
+        {
+            "id": "inference",
+            "name": "Inference",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://inference.net/v1",
+            "env": [
+                "INFERENCE_API_KEY"
+            ],
+            "doc": "https://inference.net/models",
+            "models": [
+                "qwen/qwen-2.5-7b-vision-instruct",
+                "osmosis/osmosis-structure-0.6b",
+                "mistral/mistral-nemo-12b-instruct",
+                "meta/llama-3.2-11b-vision-instruct"
+            ]
+        },
+        {
+            "id": "llmgateway",
+            "name": "DevPass (LLM Gateway)",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.llmgateway.io/v1",
+            "env": [
+                "LLMGATEWAY_API_KEY"
+            ],
+            "doc": "https://llmgateway.io/docs",
+            "models": [
+                "codestral-2508",
+                "gpt-5-mini",
+                "minimax-m2.5-highspeed",
+                "gpt-5.6-terra"
+            ]
+        },
+        {
+            "id": "llmgateway-providers",
+            "name": "LLM Gateway",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.llmgateway.io/v1",
+            "env": [
+                "LLMGATEWAY_API_KEY"
+            ],
+            "doc": "https://llmgateway.io/docs",
+            "models": [
+                "sakana/fugu-ultra-v2.0",
+                "sakana/fugu-ultra",
+                "sakana/fugu-max",
+                "inference.net/kimi-k3.1-pro"
+            ]
+        },
+        {
+            "id": "lowrouter",
+            "name": "LowRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.lowrouter.ai/v1",
+            "env": [
+                "LOWROUTER_API_KEY"
+            ],
+            "doc": "https://lowrouter.ai/docs/models/available",
+            "models": [
+                "auto/mistralai/codestral-2508",
+                "auto/mistralai/ministral-8b-2512",
+                "auto/mistralai/ministral-3b-2512",
+                "auto/mistralai/mistral-large-2512"
+            ]
+        },
+        {
+            "id": "openrouter",
+            "name": "OpenRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://openrouter.ai/api/v1",
+            "env": [
+                "OPENROUTER_API_KEY"
+            ],
+            "doc": "https://openrouter.ai/models",
+            "models": [
+                "sakana/sakana-namazu",
+                "sakana/fugu-ultra-v2",
+                "sakana/fugu-ultra",
+                "sakana/fugu-max"
+            ],
+            "model_patches": {
+                "sakana/sakana-namazu": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "sakana/fugu-ultra": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                },
+                "sakana/fugu-max": {
+                    "compatibility": {
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "orcarouter",
+            "name": "OrcaRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.orcarouter.ai/v1",
+            "env": [
+                "ORCAROUTER_API_KEY"
+            ],
+            "doc": "https://docs.orcarouter.ai",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-reasoner"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4-pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-reasoner": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "trustedrouter",
+            "name": "TrustedRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.trustedrouter.com/v1",
+            "env": [
+                "TRUSTEDROUTER_API_KEY"
+            ],
+            "doc": "https://trustedrouter.com/docs",
+            "models": [
+                "trustedrouter/synth-code",
+                "trustedrouter/synth",
+                "trustedrouter/auto",
+                "trustedrouter/cheap"
+            ]
+        },
+        {
+            "id": "unorouter",
+            "name": "UnoRouter",
+            "group": "aggregator",
+            "protocol": "openai",
+            "base_url": "https://api.unorouter.com/v1",
+            "env": [
+                "UNOROUTER_API_KEY"
+            ],
+            "doc": "https://unorouter.com/models",
+            "models": [
+                "glm-5.2:free",
+                "deepseek-v4-pro",
+                "minimax-m2.7:free",
+                "kimi-k2.6"
+            ]
+        },
+        {
+            "id": "302ai",
+            "name": "302.AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.302.ai/v1",
+            "env": [
+                "302AI_API_KEY"
+            ],
+            "doc": "https://doc.302.ai",
+            "models": [
+                "gpt-5-mini",
+                "gemini-2.5-flash-preview-09-2025",
+                "gpt-5.6-terra",
+                "kimi-k3.1-pro"
+            ],
+            "model_patches": {
+                "kimi-k3.1-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "abacus",
+            "name": "Abacus",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://routellm.abacus.ai/v1",
+            "env": [
+                "ABACUS_API_KEY"
+            ],
+            "doc": "https://abacus.ai/help/api",
+            "models": [
+                "gpt-5-mini",
+                "gpt-5.6-terra",
+                "claude-opus-4-20250514",
+                "claude-3-7-sonnet-20250219"
+            ]
+        },
+        {
+            "id": "abliteration-ai",
+            "name": "abliteration.ai",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.abliteration.ai/v1",
+            "env": [
+                "ABLIT_KEY"
+            ],
+            "doc": "https://docs.abliteration.ai/models",
+            "models": [
+                "abliterated-model",
+                "abliterated-model-large-v2",
+                "abliterated-model-large"
+            ]
+        },
+        {
+            "id": "above",
+            "name": "above.dev",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.above.dev/v1",
+            "env": [
+                "ABOVE_API_KEY"
+            ],
+            "doc": "https://above.dev/docs",
+            "models": [
+                "deepseek-v4-pro",
+                "deepseek-v4-flash",
+                "deepseek-v4.1-flash",
+                "mimo-v2.6-pro"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "mimo-v2.6-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "agnes",
+            "name": "Agnes AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://apihub.agnes-ai.com/v1",
+            "env": [
+                "AGNES_API_KEY"
+            ],
+            "doc": "https://agnes-ai.com/doc",
+            "models": [
+                "agnes-3.0-flash",
+                "agnes-2.5-flash",
+                "agnes-2.5-pro-alpha",
+                "agnes-2.0-flash"
+            ],
+            "model_patches": {
+                "agnes-3.0-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "agnes-2.5-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "agnes-2.5-pro-alpha": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "agnes-2.0-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ai21",
+            "name": "AI21 Labs",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.ai21.com/studio/v1",
+            "env": [
+                "AI21_API_KEY"
+            ],
+            "doc": "https://docs.ai21.com/docs/jamba-foundation-models",
+            "models": [
+                "jamba-mini",
+                "jamba-large"
+            ]
+        },
+        {
+            "id": "aiand",
+            "name": "ai&",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.aiand.com/v1",
+            "env": [
+                "AIAND_API_KEY"
+            ],
+            "doc": "https://docs.aiand.com/",
+            "models": [
+                "qwen/qwen3.6-27b",
+                "qwen/qwen3.8-27b",
+                "zai-org/glm-5.3-flash",
+                "zai-org/glm-5.3"
+            ],
+            "model_patches": {
+                "qwen/qwen3.8-27b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/glm-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "aimlapi",
+            "name": "AI/ML API",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.aimlapi.com/v1",
+            "env": [
+                "AIMLAPI_API_KEY"
+            ],
+            "doc": "https://docs.aimlapi.com",
+            "models": [
+                "sakana/fugu-ultra-v2",
+                "sakana/fugu-ultra",
+                "sakana/fugu-max",
+                "deepseek/deepseek-v4-pro"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ainetcafe",
+            "name": "ainetcafe",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://microquickjs.com/v1",
+            "env": [
+                "AINETCAFE_API_KEY"
+            ],
+            "doc": "https://ainetcafe.com/k3/guides/",
+            "models": [
+                "Kimi-K3"
+            ],
+            "model_patches": {
+                "Kimi-K3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "aixy",
+            "name": "Aixy",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.aixy-gateway.com/v1",
+            "env": [
+                "AIXY_API_KEY"
+            ],
+            "doc": "https://docs.aixy-gateway.com/integrations/overview",
+            "models": [
+                "anthropic/claude-fable-5-1",
+                "anthropic/claude-haiku-5-5",
+                "anthropic/claude-opus-5-5",
+                "anthropic/claude-sonnet-5-5"
+            ]
+        },
+        {
+            "id": "aki-io",
+            "name": "AKI.IO",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://aki.io/v1",
+            "env": [
+                "AKI_IO_API_KEY"
+            ],
+            "doc": "https://aki.io/docs/",
+            "models": [
+                "gpt-oss-120b",
+                "mistral4-119b",
+                "qwen3.6-35b",
+                "deepseek-v4.1-flash-552b"
+            ]
+        },
+        {
+            "id": "ambient",
+            "name": "Ambient",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.ambient.xyz/v1",
+            "env": [
+                "AMBIENT_API_KEY"
+            ],
+            "doc": "https://ambient.xyz",
+            "models": [
+                "qwen/qwen3.6-27b",
+                "qwen/qwen3.8-27b",
+                "qwen/qwen3-30b-a3b-instruct-2507",
+                "qwen/qwen3.6-35b-a3b"
+            ]
+        },
+        {
+            "id": "amd",
+            "name": "AMD",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://developer.amd.com.cn/radeon/api/v1",
+            "env": [
+                "AMD_API_KEY"
+            ],
+            "doc": "https://developer.amd.com.cn/radeon/tokenfactory",
+            "models": [
+                "MiniCPM-V-4.7-35B-A3B",
+                "MiMo-V2.6-Flash",
+                "GLM-5.3-Flash",
+                "MiniCPM5-2B"
+            ]
+        },
+        {
+            "id": "anyapi",
+            "name": "AnyAPI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.anyapi.ai/v1",
+            "env": [
+                "ANYAPI_API_KEY"
+            ],
+            "doc": "https://docs.anyapi.ai",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-r1",
+                "deepseek/deepseek-chat"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-r1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "arcee",
+            "name": "Arcee",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.arcee.ai/api/v1",
+            "env": [
+                "ARCEE_API_KEY"
+            ],
+            "doc": "https://docs.arcee.ai",
+            "models": [
+                "trinity-large-thinking",
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4.1-flash"
+            ],
+            "model_patches": {
+                "trinity-large-thinking": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek/deepseek-v4-pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek/deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "auriko",
+            "name": "Auriko",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.auriko.ai/v1",
+            "env": [
+                "AURIKO_API_KEY"
+            ],
+            "doc": "https://docs.auriko.ai",
+            "models": [
+                "deepseek-v4-pro",
+                "minimax-m2-7",
+                "grok-4.3",
+                "kimi-k2.6"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "bailing",
+            "name": "Bailing",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.tbox.cn/api/llm/v1",
+            "env": [
+                "BAILING_API_TOKEN"
+            ],
+            "doc": "https://alipaytbox.yuque.com/sxs0ba/ling/intro",
+            "models": [
+                "Ling-1T",
+                "Ring-1T"
+            ]
+        },
+        {
+            "id": "baseten",
+            "name": "Baseten",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.baseten.co/v1",
+            "env": [
+                "BASETEN_API_KEY"
+            ],
+            "doc": "https://docs.baseten.co/inference/model-apis/overview",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3-Fast",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-5.2-Fast"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3-Fast": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.2-Fast": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "bee",
+            "name": "Bee by HEOSSI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.bee.heossi.com/bee",
+            "env": [
+                "BEE_API_KEY"
+            ],
+            "doc": "https://bee.heossi.com/docs/sdks",
+            "models": [
+                "bee-comb",
+                "bee-swarm",
+                "bee-hive",
+                "bee-brood"
+            ]
+        },
+        {
+            "id": "berget",
+            "name": "Berget.AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.berget.ai/v1",
+            "env": [
+                "BERGET_API_KEY"
+            ],
+            "doc": "https://api.berget.ai",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.2",
+                "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+                "Qwen/Qwen3.8-27B-FP8"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "blueclaw",
+            "name": "Blue Claw",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://openai.blueclaw.network/v1",
+            "env": [
+                "BLUECLAW_API_KEY"
+            ],
+            "doc": "https://blueclaw.network",
+            "models": [
+                "Qwen3.8-27B"
+            ]
+        },
+        {
+            "id": "boundless",
+            "name": "Boundless",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.inference.boundless.network/v1",
+            "env": [
+                "BOUNDLESS_API_KEY"
+            ],
+            "doc": "https://inference.boundless.network/models",
+            "models": [
+                "deepseek-v4-pro-0813",
+                "qwen3.8-flash",
+                "minimax-m3",
+                "claude-opus-5"
+            ]
+        },
+        {
+            "id": "chutes",
+            "name": "Chutes",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://llm.chutes.ai/v1",
+            "env": [
+                "CHUTES_API_KEY"
+            ],
+            "doc": "https://llm.chutes.ai/v1/models",
+            "models": [
+                "zai-org/GLM-5.1-TEE",
+                "zai-org/GLM-5.2-TEE",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-5.2-Fast"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.1-TEE": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.2-TEE": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.2-Fast": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "clarifai",
+            "name": "Clarifai",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.clarifai.com/v2/ext/openai/v1",
+            "env": [
+                "CLARIFAI_PAT"
+            ],
+            "doc": "https://docs.clarifai.com/compute/inference/",
+            "models": [
+                "qwen/qwenLM/models/Qwen3-30B-A3B-Thinking-2507",
+                "qwen/qwenLM/models/Qwen3-30B-A3B-Instruct-2507",
+                "qwen/qwenCoder/models/Qwen3-Coder-30B-A3B-Instruct",
+                "clarifai/main/models/mm-poly-8b"
+            ]
+        },
+        {
+            "id": "claudinio",
+            "name": "Claudinio",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.claudin.io/v1",
+            "env": [
+                "CLAUDINIO_API_KEY"
+            ],
+            "doc": "https://claudin.io",
+            "models": [
+                "claudius",
+                "claudinio"
+            ]
+        },
+        {
+            "id": "cline-pass",
+            "name": "ClinePass",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.cline.bot/api/v1",
+            "env": [
+                "CLINE_API_KEY"
+            ],
+            "doc": "https://docs.cline.bot/getting-started/clinepass",
+            "models": [
+                "cline-pass/deepseek-v4-pro",
+                "cline-pass/muse-spark-1.3-contributor",
+                "cline-pass/kimi-k2.7-code",
+                "cline-pass/kimi-k2.6"
+            ]
+        },
+        {
+            "id": "cloudferro-sherlock",
+            "name": "CloudFerro Sherlock",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api-sherlock.cloudferro.com/openai/v1",
+            "env": [
+                "CLOUDFERRO_SHERLOCK_API_KEY"
+            ],
+            "doc": "https://docs.sherlock.cloudferro.com/",
+            "models": [
+                "speakleash/Bielik-11B-v3.0-Instruct",
+                "zai-org/GLM-5.3",
+                "meta-llama/Llama-3.3-70B-Instruct",
+                "MiniMaxAI/MiniMax-M2.5"
+            ]
+        },
+        {
+            "id": "commandcode",
+            "name": "CommandCode",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.commandcode.ai/provider/v1",
+            "env": [
+                "CMD_API_KEY"
+            ],
+            "doc": "https://commandcode.ai/docs/provider",
+            "models": [
+                "gpt-5.6-terra",
+                "claude-opus-5",
+                "gpt-5.6-luna",
+                "claude-fable-5-1"
+            ]
+        },
+        {
+            "id": "coralbricks",
+            "name": "CoralBricks",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.coralbricks.ai/v1",
+            "env": [
+                "CORAL_API_KEY"
+            ],
+            "doc": "https://www.coralbricks.ai/docs",
+            "models": [
+                "deepseek-v4.1-flash-fast"
+            ]
+        },
+        {
+            "id": "cortecs",
+            "name": "Cortecs",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.cortecs.ai/v1",
+            "env": [
+                "CORTECS_API_KEY"
+            ],
+            "doc": "https://api.cortecs.ai/v1/models",
+            "models": [
+                "pixtral-large-2502",
+                "codestral-2508",
+                "gpt-5-mini",
+                "qwen3guard-gen-8b"
+            ]
+        },
+        {
+            "id": "crossmodel",
+            "name": "CrossModel",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.crossmodel.ai/v1",
+            "env": [
+                "CROSSMODEL_API_KEY"
+            ],
+            "doc": "https://www.crossmodel.ai/docs",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-v4.1-flash",
+                "deepseek/deepseek-v4-flash-vision-exp"
+            ]
+        },
+        {
+            "id": "crusoe",
+            "name": "Crusoe",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.inference.crusoecloud.com/v1",
+            "env": [
+                "CRUSOE_API_KEY"
+            ],
+            "doc": "https://docs.crusoecloud.com/managed-inference/overview",
+            "models": [
+                "meta-llama/Llama-3.3-70B-Instruct",
+                "nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B",
+                "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
+                "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B"
+            ]
+        },
+        {
+            "id": "daoxe",
+            "name": "DaoXE",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://daoxe.com/v1",
+            "env": [
+                "DAOXE_API_KEY"
+            ],
+            "doc": "https://daoxe.com/pricing",
+            "models": [
+                "grok-4.5",
+                "grok-4.3",
+                "gpt-5.4",
+                "claude-sonnet-4-6"
+            ]
+        },
+        {
+            "id": "digitalocean",
+            "name": "DigitalOcean",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.do-ai.run/v1",
+            "env": [
+                "DIGITALOCEAN_ACCESS_TOKEN"
+            ],
+            "doc": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/",
+            "models": [
+                "openai-gpt-oss-120b",
+                "deepseek-v4-pro",
+                "openai-gpt-4o",
+                "all-mini-lm-l6-v2"
+            ],
+            "model_patches": {
+                "openai-gpt-oss-120b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "echo",
+            "name": "Echo",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://echo.tracerml.ai/v1",
+            "env": [
+                "ECHO_API_KEY"
+            ],
+            "doc": "https://echo.tracerml.ai/docs/api",
+            "models": [
+                "echo"
+            ]
+        },
+        {
+            "id": "edenai",
+            "name": "Eden AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.edenai.run/v3",
+            "env": [
+                "EDENAI_API_KEY"
+            ],
+            "doc": "https://docs.edenai.co",
+            "models": [
+                "deepseek-v4-flash-vision-exp",
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-v4-flash-vision-exp"
+            ]
+        },
+        {
+            "id": "empiriolabs",
+            "name": "EmpirioLabs AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.empiriolabs.ai/v1",
+            "env": [
+                "EMPIRIOLABS_API_KEY"
+            ],
+            "doc": "https://docs.empiriolabs.ai",
+            "models": [
+                "qwen3-5-4b",
+                "deepseek-v4-pro",
+                "minimax-m2-7",
+                "qwen3-5-122b-a10b"
+            ]
+        },
+        {
+            "id": "engy",
+            "name": "engy",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.engy.ai/v1",
+            "env": [
+                "ENGY_API_KEY"
+            ],
+            "doc": "https://engy.ai/pricing",
+            "models": [
+                "deepseek-v4.1-flash",
+                "deepseek-v4.1-flash-1017",
+                "glm-5.3-flash",
+                "glm-5.2"
+            ],
+            "model_patches": {
+                "deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash-1017": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "glm-5.2": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "evroc",
+            "name": "evroc",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://models.think.evroc.com/v1",
+            "env": [
+                "EVROC_API_KEY"
+            ],
+            "doc": "https://docs.evroc.com/products/think/overview.html",
+            "models": [
+                "zai-org/GLM-5.2",
+                "nvidia/Llama-3.3-70B-Instruct-FP8",
+                "mistralai/Voxtral-Small-24B-2507",
+                "mistralai/Mistral-Medium-3.5-128B"
+            ]
+        },
+        {
+            "id": "fireworks-ai",
+            "name": "Fireworks AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.fireworks.ai/inference/v1",
+            "env": [
+                "FIREWORKS_API_KEY"
+            ],
+            "doc": "https://fireworks.ai/docs/",
+            "models": [
+                "accounts/fireworks/models/glm-5p3",
+                "accounts/fireworks/models/glm-5p3-flash",
+                "accounts/fireworks/models/minimax-m3",
+                "accounts/fireworks/models/deepseek-v4p1-flash"
+            ],
+            "model_patches": {
+                "accounts/fireworks/models/glm-5p3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "accounts/fireworks/models/glm-5p3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "accounts/fireworks/models/minimax-m3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "accounts/fireworks/models/deepseek-v4p1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "friendli",
+            "name": "Friendli",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.friendli.ai/serverless/v1",
+            "env": [
+                "FRIENDLI_TOKEN"
+            ],
+            "doc": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.1",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-5.2"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.2": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "frogbot",
+            "name": "FrogBot",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://app.frogbot.ai/api/v1",
+            "env": [
+                "FROGBOT_API_KEY"
+            ],
+            "doc": "https://docs.frogbot.ai",
+            "models": [
+                "deepseek-v4-pro",
+                "minimax-m2-7",
+                "grok-4-1-fast-non-reasoning",
+                "gpt-oss-120b"
+            ]
+        },
+        {
+            "id": "gmicloud",
+            "name": "GMI Cloud",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.gmi-serving.com/v1",
+            "env": [
+                "GMICLOUD_API_KEY"
+            ],
+            "doc": "https://docs.gmicloud.ai/inference-engine/api-reference/llm-api-reference",
+            "models": [
+                "zai-org/GLM-5.1-FP8",
+                "zai-org/GLM-5.2-FP8",
+                "zai-org/GLM-5-FP8",
+                "deepseek-ai/DeepSeek-V4-Pro"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.1-FP8": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.2-FP8": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5-FP8": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-ai/DeepSeek-V4-Pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "greenpt",
+            "name": "GreenPT",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.greenpt.ai/v1",
+            "env": [
+                "GREENPT_API_KEY"
+            ],
+            "doc": "https://docs.greenpt.ai",
+            "models": [
+                "kimi-k2.7-code",
+                "voxtral-small-24b-2507",
+                "kimi-k2.6-fast",
+                "glm-5.2-honey-ultra"
+            ]
+        },
+        {
+            "id": "helicone",
+            "name": "Helicone",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://ai-gateway.helicone.ai/v1",
+            "env": [
+                "HELICONE_API_KEY"
+            ],
+            "doc": "https://helicone.ai/models",
+            "models": [
+                "gpt-5-mini",
+                "sonar-reasoning-pro",
+                "llama-prompt-guard-2-22m",
+                "llama-4-scout"
+            ]
+        },
+        {
+            "id": "hetzner",
+            "name": "Hetzner",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.hetzner.com/api/v1",
+            "env": [
+                "HETZNER_API_KEY"
+            ],
+            "doc": "https://experiments.hetzner.com/docs/inference",
+            "models": [
+                "Qwen3.8-27B",
+                "Qwen/Qwen3.6-35B-A3B-FP8"
+            ]
+        },
+        {
+            "id": "hopper",
+            "name": "Hopper",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.withhopper.com/v1",
+            "env": [
+                "HOPPER_API_KEY"
+            ],
+            "doc": "https://withhopper.com/agents/deepseek-v4.1-flash-1017",
+            "models": [
+                "deepseek-v4.1-flash-1017-abliterated",
+                "deepseek-v4.1-flash-1017"
+            ],
+            "model_patches": {
+                "deepseek-v4.1-flash-1017": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "supportsSystemUpdates": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "hpc-ai",
+            "name": "HPC-AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.hpc-ai.com/inference/v1",
+            "env": [
+                "HPC_AI_API_KEY"
+            ],
+            "doc": "https://www.hpc-ai.com/doc/docs/quickstart/",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "zai-org/glm-5.2",
+                "zai-org/glm-5.1"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/glm-5.2": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "huggingface",
+            "name": "Hugging Face",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://router.huggingface.co/v1",
+            "env": [
+                "HF_TOKEN"
+            ],
+            "doc": "https://huggingface.co/docs/inference-providers",
+            "models": [
+                "zai-org/AutoGLM-Phone-9B-Multilingual",
+                "zai-org/GLM-4.5V",
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.1"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "hyper",
+            "name": "Charm Hyper",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://hyper.charm.land/v1",
+            "env": [
+                "HYPER_API_KEY"
+            ],
+            "doc": "https://hyper.charm.land",
+            "models": [
+                "kimi-k3.1-pro",
+                "deepseek-v4-pro-0813",
+                "qwen3.8-flash",
+                "minimax-m3"
+            ]
+        },
+        {
+            "id": "impossibl",
+            "name": "Impossibl",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.impossibl.com/v1",
+            "env": [
+                "IMPOSSIBL_API_KEY"
+            ],
+            "doc": "https://impossibl.com/docs/models",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "qwen/qwen3.8-max-preview",
+                "qwen/qwen3.7-plus"
+            ]
+        },
+        {
+            "id": "inception",
+            "name": "Inception",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.inceptionlabs.ai/v1",
+            "env": [
+                "INCEPTION_API_KEY"
+            ],
+            "doc": "https://docs.inceptionlabs.ai/get-started/models",
+            "models": [
+                "mercury-3",
+                "mercury-edit-2",
+                "mercury-2",
+                "mercury-2.5"
+            ]
+        },
+        {
+            "id": "inceptron",
+            "name": "Inceptron",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.inceptron.io/v1",
+            "env": [
+                "INCEPTRON_API_KEY"
+            ],
+            "doc": "https://docs.inceptron.io",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-5.2",
+                "deepseek-ai/DeepSeek-V4-Flash-0731"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-ai/DeepSeek-V4-Flash-0731": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "inco",
+            "name": "Inco",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.inco.ai/v1",
+            "env": [
+                "INCO_API_KEY"
+            ],
+            "doc": "https://platform.inco.ai/docs",
+            "models": [
+                "glm-5.3-flash:fast",
+                "minimax-m3",
+                "minimax-m3:fast",
+                "deepseek-v4.1-flash:fast"
+            ],
+            "model_patches": {
+                "glm-5.3-flash:fast": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash:fast": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "inferx",
+            "name": "InferX",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://model.inferx.net/endpoints/v1",
+            "env": [
+                "INFERX_API_KEY"
+            ],
+            "doc": "https://model.inferx.net/endpoints",
+            "models": [
+                "Qwen3.6-35B-A3B-FP8",
+                "deepseek-v4-flash",
+                "Agents-A1",
+                "Devstral-2-123B-Instruct-2512-int4-AutoRound"
+            ]
+        },
+        {
+            "id": "io-net",
+            "name": "IO.NET",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.intelligence.io.solutions/api/v1",
+            "env": [
+                "IOINTELLIGENCE_API_KEY"
+            ],
+            "doc": "https://io.net/docs/guides/intelligence/io-intelligence",
+            "models": [
+                "zai-org/GLM-4.6",
+                "meta-llama/Llama-3.2-90B-Vision-Instruct",
+                "meta-llama/Llama-3.3-70B-Instruct",
+                "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8"
+            ]
+        },
+        {
+            "id": "iteracompute",
+            "name": "IteraCompute",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.iteracompute.com/v1",
+            "env": [
+                "ITERACOMPUTE_API_KEY"
+            ],
+            "doc": "https://iteracompute.com/docs.html",
+            "models": [
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4.1-flash",
+                "deepseek/deepseek-v4-flash-0731",
+                "qwen/qwen3.8-2.4t-a95b"
+            ]
+        },
+        {
+            "id": "jalapeno",
+            "name": "Jalapeno Cloud",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.jalapeno-cloud.ai/v1",
+            "env": [
+                "JALAPENO_API_KEY"
+            ],
+            "doc": "https://www.jalapeno-cloud.ai/docs/",
+            "models": [
+                "Qwen3-Next-80B-A3B-Thinking",
+                "Hy3",
+                "Qwen3.5-35B-A3B",
+                "Qwen3-VL-235B-A22B-Instruct"
+            ],
+            "model_patches": {
+                "Qwen3-Next-80B-A3B-Thinking": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "Hy3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "Qwen3.5-35B-A3B": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "jiekou",
+            "name": "Jiekou.AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.jiekou.ai/openai",
+            "env": [
+                "JIEKOU_API_KEY"
+            ],
+            "doc": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev",
+            "models": [
+                "gpt-5-mini",
+                "claude-opus-4-20250514",
+                "gpt-5-pro",
+                "grok-4-1-fast-non-reasoning"
+            ]
+        },
+        {
+            "id": "kenari",
+            "name": "Kenari",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://kenari.id/v1",
+            "env": [
+                "KENARI_API_KEY"
+            ],
+            "doc": "https://kenari.id/docs",
+            "models": [
+                "deepseek-v4-pro",
+                "mistral-large:free",
+                "minimax-m2-7",
+                "deepseek-v4-1-flash"
+            ]
+        },
+        {
+            "id": "kilo",
+            "name": "Kilo Gateway",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.kilo.ai/api/gateway",
+            "env": [
+                "KILO_API_KEY"
+            ],
+            "doc": "https://kilo.ai",
+            "models": [
+                "sakana/sakana-namazu",
+                "sakana/fugu-ultra-v2",
+                "sakana/fugu-ultra",
+                "sakana/fugu-max"
+            ]
+        },
+        {
+            "id": "klokintegration",
+            "name": "klokintegration.se",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api-gw.klok.ipaas.se/proxy/kloker-key/v1",
+            "env": [
+                "KLOKINTEGRATION_API_KEY"
+            ],
+            "doc": "https://klokintegration.se/docs/ai-api",
+            "models": [
+                "Kloker-Integration-Developer",
+                "Kloker",
+                "Kloker-Integration-Architect"
+            ]
+        },
+        {
+            "id": "kosmik",
+            "name": "Kosmik Compute",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.koscompute.com/v1",
+            "env": [
+                "KOSMIK_API_KEY"
+            ],
+            "doc": "https://api.koscompute.com/docs/",
+            "models": [
+                "qwen/qwen3.8-27b"
+            ],
+            "model_patches": {
+                "qwen/qwen3.8-27b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "lilac",
+            "name": "Lilac",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.getlilac.com/v1",
+            "env": [
+                "LILAC_API_KEY"
+            ],
+            "doc": "https://docs.getlilac.com/inference/models",
+            "models": [
+                "zai-org/glm-5.2",
+                "minimaxai/minimax-m3",
+                "moonshotai/kimi-k2.6",
+                "google/gemma-4-31b-it"
+            ]
+        },
+        {
+            "id": "liquid",
+            "name": "Liquid Inference",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://router.inference.ai.exchange/v1",
+            "env": [
+                "LIQUID_API_KEY"
+            ],
+            "doc": "https://inference.ai.exchange/docs",
+            "models": [
+                "liquid.auto"
+            ]
+        },
+        {
+            "id": "llmtech",
+            "name": "LLM Tech",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.llmtech.eu/v1",
+            "env": [
+                "LLMTECH_API_KEY"
+            ],
+            "doc": "https://llmtech.eu/models/qwen3.8-27b",
+            "models": [
+                "nvidia/Qwen3.8-27B-NVFP4"
+            ]
+        },
+        {
+            "id": "llmtr",
+            "name": "LLMTR",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://llmtr.com/v1",
+            "env": [
+                "LLMTR_API_KEY"
+            ],
+            "doc": "https://llmtr.com/docs",
+            "models": [
+                "medgemma-4b",
+                "muse-glimmer-30b-tr",
+                "trendyol-asure-12b",
+                "qwen3-6-35b"
+            ]
+        },
+        {
+            "id": "longcat",
+            "name": "LongCat",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.longcat.chat/openai",
+            "env": [
+                "LONGCAT_API_KEY"
+            ],
+            "doc": "https://longcat.chat/platform/docs/",
+            "models": [
+                "LongCat-2.0",
+                "LongCat-2.5-Preview"
+            ],
+            "model_patches": {
+                "LongCat-2.0": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "lucidquery",
+            "name": "LucidQuery",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.lucidquery.com/v1",
+            "env": [
+                "LUCIDQUERY_API_KEY"
+            ],
+            "doc": "https://lucidquery.com/docs",
+            "models": [
+                "lucidnova-rf1-100b",
+                "lucidquery-agi-01-swift",
+                "lucidquery-nexus-coder",
+                "lucidquery-agi-01-frontier"
+            ]
+        },
+        {
+            "id": "meganova",
+            "name": "Meganova",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.meganova.ai/v1",
+            "env": [
+                "MEGANOVA_API_KEY"
+            ],
+            "doc": "https://docs.meganova.ai",
+            "models": [
+                "zai-org/GLM-5",
+                "zai-org/GLM-4.7",
+                "zai-org/GLM-4.6",
+                "meta-llama/Llama-3.3-70B-Instruct"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-4.7": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-4.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "melious",
+            "name": "Melious",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.melious.ai/v1",
+            "env": [
+                "MELIOUS_API_KEY"
+            ],
+            "doc": "https://melious.ai/docs/reference/models",
+            "models": [
+                "kimi-k2.7-code",
+                "kimi-k2.6",
+                "deepseek-v4.1-flash",
+                "deepseek-v4.1-flash-1017"
+            ],
+            "model_patches": {
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.6": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash-1017": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "mixlayer",
+            "name": "Mixlayer",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://models.mixlayer.ai/v1",
+            "env": [
+                "MIXLAYER_API_KEY"
+            ],
+            "doc": "https://docs.mixlayer.com",
+            "models": [
+                "qwen/qwen3.5-35b-a3b",
+                "qwen/qwen3.5-9b",
+                "qwen/qwen3.5-122b-a10b",
+                "qwen/qwen3.5-27b"
+            ]
+        },
+        {
+            "id": "moark",
+            "name": "Moark",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://moark.com/v1",
+            "env": [
+                "MOARK_API_KEY"
+            ],
+            "doc": "https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90",
+            "models": [
+                "Qwen3.6-Flash",
+                "MiniMax-M2.1",
+                "DeepSeek-V4-Pro",
+                "deepseek-v4-flash-0731"
+            ]
+        },
+        {
+            "id": "modal",
+            "name": "Modal",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.us-west.modal.direct/v1",
+            "env": [
+                "MODAL_PROXY_TOKEN"
+            ],
+            "doc": "https://modal.com/docs/guide/endpoints",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3",
+                "nvidia/GLM-5.3-Flash-NVFP4",
+                "thinkingmachines/Inkling-NVFP4"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "nvidia/GLM-5.3-Flash-NVFP4": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "thinkingmachines/Inkling-NVFP4": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "model-oracle-ai",
+            "name": "Model Oracle AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.modeloracle.com/api/v1",
+            "env": [
+                "MODEL_ORACLE_API_KEY"
+            ],
+            "doc": "https://modeloracle.com/setup/",
+            "models": [
+                "deepseek-v4-pro",
+                "gpt-5.4",
+                "auto",
+                "claude-haiku-4.5"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "modelis",
+            "name": "Modelis",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://modelishub.com/v1",
+            "env": [
+                "MODELIS_API_KEY"
+            ],
+            "doc": "https://modelishub.com/pricing",
+            "models": [
+                "deepseek-v4-pro",
+                "deepseek-v4-flash",
+                "gemini-2.5-flash",
+                "gemini-2.5-pro"
+            ]
+        },
+        {
+            "id": "modular",
+            "name": "Modular",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.modular.com/v1",
+            "env": [
+                "MODULAR_API_KEY"
+            ],
+            "doc": "https://docs.modular.com/models",
+            "models": [
+                "deepseek/deepseek-v4.1-flash-1017",
+                "MiniMaxAI/MiniMax-M3.1-Flash",
+                "minimax/minimax-m3",
+                "google/gemma-4-31b-it"
+            ],
+            "model_patches": {
+                "MiniMaxAI/MiniMax-M3.1-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "minimax/minimax-m3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "google/gemma-4-31b-it": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "morph",
+            "name": "Morph",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.morphllm.com/v1",
+            "env": [
+                "MORPH_API_KEY"
+            ],
+            "doc": "https://docs.morphllm.com/api-reference/introduction",
+            "models": [
+                "morph-v3-fast",
+                "morph-glm52-744b",
+                "morph-dsv41flash",
+                "auto"
+            ],
+            "model_patches": {
+                "morph-glm52-744b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "morph-dsv41flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "munito",
+            "name": "Munito AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.munito.ai/inference/v1",
+            "env": [
+                "MUNITO_API_KEY"
+            ],
+            "doc": "https://docs.munito.ai/models",
+            "models": [
+                "qwen/qwen3.8-27b",
+                "zai-org/glm-5.3-flash",
+                "aleph-alpha/kolibri-1",
+                "deepseek-ai/deepseek-v4-flash"
+            ],
+            "model_patches": {
+                "qwen/qwen3.8-27b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "aleph-alpha/kolibri-1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-ai/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "munito-eu",
+            "name": "Munito AI (EU)",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.eu.munito.ai/inference/v1",
+            "env": [
+                "MUNITO_API_KEY"
+            ],
+            "doc": "https://docs.munito.ai/regions",
+            "models": [
+                "qwen/qwen3.8-27b",
+                "zai-org/glm-5.3-flash",
+                "aleph-alpha/kolibri-1",
+                "deepseek-ai/deepseek-v4-flash"
+            ],
+            "model_patches": {
+                "qwen/qwen3.8-27b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "aleph-alpha/kolibri-1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-ai/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "nan",
+            "name": "NaN",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.nan.builders/v1",
+            "env": [
+                "NAN_API_KEY"
+            ],
+            "doc": "https://nan.builders/docs/models",
+            "models": [
+                "qwen3.8-flash",
+                "deepseek-v4-flash",
+                "glm5.3",
+                "mimo-v2.6-flash"
+            ]
+        },
+        {
+            "id": "nano-gpt",
+            "name": "NanoGPT",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://nano-gpt.com/api/v1",
+            "env": [
+                "NANO_GPT_API_KEY"
+            ],
+            "doc": "https://docs.nano-gpt.com",
+            "models": [
+                "claw-medium",
+                "gemini-2.5-flash-preview-09-2025",
+                "gemma-4-26b-a4b-it-chimerax",
+                "gemma-4-26b-a4b-it-chimeraxheretic"
+            ]
+        },
+        {
+            "id": "nearai",
+            "name": "NEAR AI Cloud",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://cloud-api.near.ai/v1",
+            "env": [
+                "NEARAI_API_KEY"
+            ],
+            "doc": "https://docs.near.ai/",
+            "models": [
+                "deepseek/deepseek-v4.1-flash-1017",
+                "deepseek/deepseek-v3.2",
+                "qwen/qwen3.5-397b-a17b",
+                "qwen/qwen3.7-max"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v3.2": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "nebius",
+            "name": "Nebius Token Factory",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.tokenfactory.nebius.com/v1",
+            "env": [
+                "NEBIUS_API_KEY"
+            ],
+            "doc": "https://docs.tokenfactory.nebius.com/",
+            "models": [
+                "reflection/beam",
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-5.2"
+            ],
+            "model_patches": {
+                "reflection/beam": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3-Flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "zai-org/GLM-5.2": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "neuralwatt",
+            "name": "Neuralwatt",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.neuralwatt.com/v1",
+            "env": [
+                "NEURALWATT_API_KEY"
+            ],
+            "doc": "https://portal.neuralwatt.com/docs",
+            "models": [
+                "kimi-k2.7-code",
+                "qwen3.6-35b-fast",
+                "deepseek-v4-flash",
+                "deepseek-v4.1-flash"
+            ]
+        },
+        {
+            "id": "nova",
+            "name": "Nova",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.nova.amazon.com/v1",
+            "env": [
+                "NOVA_API_KEY"
+            ],
+            "doc": "https://nova.amazon.com/dev/documentation",
+            "models": [
+                "nova-2-lite-v1",
+                "nova-2-pro-v1"
+            ]
+        },
+        {
+            "id": "novita-ai",
+            "name": "Novita AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.novita.ai/openai",
+            "env": [
+                "NOVITA_API_KEY"
+            ],
+            "doc": "https://novita.ai/docs/guides/introduction",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4.1-flash",
+                "deepseek/deepseek-r1-0528-qwen3-8b"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek/deepseek-v4-pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "nvidia",
+            "name": "Nvidia",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://integrate.api.nvidia.com/v1",
+            "env": [
+                "NVIDIA_API_KEY"
+            ],
+            "doc": "https://docs.api.nvidia.com/nim/",
+            "models": [
+                "poolside/laguna-xs-2.1",
+                "stepfun-ai/step-5-preview",
+                "black-forest-labs/flux_2-klein-4b",
+                "black-forest-labs/flux.1-dev"
+            ],
+            "model_patches": {
+                "stepfun-ai/step-5-preview": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "oci",
+            "name": "OCI Generative AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1",
+            "env": [
+                "OCI_GENAI_API_KEY"
+            ],
+            "doc": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/pretrained-models.htm",
+            "models": [
+                "openai.gpt-oss-120b",
+                "xai.grok-4.3",
+                "meta.llama-3.3-70b-instruct",
+                "meta.llama-4-maverick-17b-128e-instruct-fp8"
+            ],
+            "model_patches": {
+                "openai.gpt-oss-120b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ofox",
+            "name": "Ofox",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.ofox.ai/v1",
+            "env": [
+                "OFOX_API_KEY"
+            ],
+            "doc": "https://ofox.ai/docs",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-v4.1-flash"
+            ]
+        },
+        {
+            "id": "ollama-cloud",
+            "name": "Ollama Cloud",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://ollama.com/v1",
+            "env": [
+                "OLLAMA_API_KEY"
+            ],
+            "doc": "https://docs.ollama.com/cloud",
+            "models": [
+                "mistral-large-3:675b",
+                "kimi-k3.1-pro",
+                "deepseek-v4-pro",
+                "kimi-k2.7-code"
+            ],
+            "model_patches": {
+                "mistral-large-3:675b": {
+                    "compatibility": {
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "kimi-k3.1-pro": {
+                    "compatibility": {
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "maxTokensField": "max_tokens"
+                    }
+                },
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "opencode",
+            "name": "OpenCode",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://opencode.ai/inference/openai/v1",
+            "env": [
+                "OPENCODE_API_KEY"
+            ],
+            "doc": "https://opencode.ai/v2/docs/console/models/",
+            "models": [
+                "gpt-5.6-terra",
+                "flint-40b-free",
+                "deepseek-v4-pro",
+                "mimo-v2-flash-free"
+            ],
+            "options": {
+                "setCacheKey": true
+            },
+            "notes": "OpenCode 网关需要会话与项目标识；由可关闭的补丁模块 opencode_session_headers 自动生成，无需手工填写。若账号还需要 x-opencode-org-id，请在自定义请求头里补上。",
+            "model_patches": {
+                "flint-40b-free": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "mimo-v2-flash-free": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "opencode-go",
+            "name": "OpenCode Go",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://opencode.ai/inference/go/openai/v1",
+            "env": [
+                "OPENCODE_API_KEY"
+            ],
+            "doc": "https://opencode.ai/v2/docs/console/go/",
+            "models": [
+                "kimi-k3.1-pro",
+                "deepseek-v4-pro",
+                "muse-spark-1.3-contributor",
+                "kimi-k2.7-code"
+            ],
+            "options": {
+                "setCacheKey": true
+            },
+            "notes": "OpenCode Go 需要 oc_sk_ 开头的 Key 以及会话/项目标识；由可关闭的补丁模块 opencode_session_headers 自动生成。",
+            "model_patches": {
+                "kimi-k3.1-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "openreason",
+            "name": "OpenReason",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.openreason.app/v1",
+            "env": [
+                "OPENREASON_API_KEY"
+            ],
+            "doc": "https://openreason.app/docs",
+            "models": [
+                "deepseek-ai/deepseek-v4-flash-0731",
+                "moonshotai/kimi-k2.7-code",
+                "openai/gpt-oss-120b"
+            ],
+            "model_patches": {
+                "deepseek-ai/deepseek-v4-flash-0731": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "moonshotai/kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "openai/gpt-oss-120b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "opper",
+            "name": "Opper",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.opper.ai/v3/compat",
+            "env": [
+                "OPPER_API_KEY"
+            ],
+            "doc": "https://opper.ai/models",
+            "models": [
+                "sonar-reasoning-pro",
+                "gpt-5.6-terra",
+                "deepseek-v4-pro",
+                "grok-4.5"
+            ],
+            "model_patches": {
+                "sonar-reasoning-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "gpt-5.6-terra": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "grok-4.5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ovhcloud",
+            "name": "OVHcloud AI Endpoints",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+            "env": [
+                "OVHCLOUD_API_KEY"
+            ],
+            "doc": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog//",
+            "models": [
+                "qwen3guard-gen-8b",
+                "gpt-oss-120b",
+                "meta-llama-3_3-70b-instruct",
+                "mistral-small-3.2-24b-instruct-2506"
+            ]
+        },
+        {
+            "id": "pareto",
+            "name": "Pareto Inference",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.paretoinference.com/v1",
+            "env": [
+                "PARETO_API_KEY"
+            ],
+            "doc": "https://docs.paretoinference.com/",
+            "models": [
+                "z-ai/glm-5.3-flash"
+            ],
+            "model_patches": {
+                "z-ai/glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "pendra",
+            "name": "Pendra",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.pendra.ai/api/v1",
+            "env": [
+                "PENDRA_API_KEY"
+            ],
+            "doc": "https://pendra.ai/docs/integrations/opencode",
+            "models": [
+                "deepseek-v4-flash",
+                "qwen3.6:27b",
+                "qwen3-coder:30b",
+                "glm-4.7-flash"
+            ]
+        },
+        {
+            "id": "pioneer",
+            "name": "Pioneer",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.fastino.ai/v1",
+            "env": [
+                "PIONEER_API_KEY"
+            ],
+            "doc": "https://agent.pioneer.ai/llms.txt",
+            "models": [
+                "gpt-5.6-terra",
+                "claude-opus-5",
+                "gpt-5.6-luna",
+                "claude-haiku-4-5"
+            ]
+        },
+        {
+            "id": "poe",
+            "name": "Poe",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.poe.com/v1",
+            "env": [
+                "POE_API_KEY"
+            ],
+            "doc": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+            "models": [
+                "empiriolabs/deepseek-v4-flash-el",
+                "empiriolabs/deepseek-v4-pro-el",
+                "fireworks-ai/kimi-k2.5-fw",
+                "stabilityai/stablediffusionxl"
+            ]
+        },
+        {
+            "id": "poolside",
+            "name": "Poolside",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.poolside.ai/v1",
+            "env": [
+                "POOLSIDE_API_KEY"
+            ],
+            "doc": "https://platform.poolside.ai",
+            "models": [
+                "poolside/laguna-m.1",
+                "poolside/laguna-s-2.1",
+                "poolside/laguna-xs-2.1"
+            ],
+            "model_patches": {
+                "poolside/laguna-m.1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "poolside/laguna-s-2.1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "poolside/laguna-xs-2.1": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "prime",
+            "name": "Prime Inference",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.pinference.ai/api/v1",
+            "env": [
+                "PRIME_API_KEY"
+            ],
+            "doc": "https://docs.primeintellect.ai/inference/overview",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-v4.1-flash",
+                "deepseek/deepseek-v4.1-flash-1017"
+            ]
+        },
+        {
+            "id": "reflection",
+            "name": "Reflection",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.reflection.ai/openai/v1",
+            "env": [
+                "REFLECTION_API_KEY"
+            ],
+            "doc": "https://developers.reflection.ai/models",
+            "models": [
+                "Beam-1.0-501B-A23B"
+            ],
+            "model_patches": {
+                "Beam-1.0-501B-A23B": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "regolo-ai",
+            "name": "Regolo AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.regolo.ai/v1",
+            "env": [
+                "REGOLO_API_KEY"
+            ],
+            "doc": "https://docs.regolo.ai/",
+            "models": [
+                "gpt-oss-120b",
+                "brick-complexity-pro",
+                "gemma4-31b",
+                "gpt-oss-20b"
+            ]
+        },
+        {
+            "id": "requesty",
+            "name": "Requesty",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://router.requesty.ai/v1",
+            "env": [
+                "REQUESTY_API_KEY"
+            ],
+            "doc": "https://requesty.ai/solution/llm-routing/models",
+            "models": [
+                "claude-sonnet-4@eu",
+                "gpt-5.6-terra",
+                "kimi-k3.1-pro",
+                "deepseek-v4-pro"
+            ]
+        },
+        {
+            "id": "routing-run",
+            "name": "routing.run",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.routing.run/v1",
+            "env": [
+                "ROUTING_RUN_API_KEY"
+            ],
+            "doc": "https://docs.routing.run/api-reference/models",
+            "models": [
+                "gpt-5.6-terra",
+                "deepseek-v4-pro",
+                "kimi-k2.7-code-nitro",
+                "kimi-k2.7-code"
+            ],
+            "model_patches": {
+                "deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "kimi-k2.7-code": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "runinfra",
+            "name": "RunInfra",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.runinfra.ai/v1",
+            "env": [
+                "RUNINFRA_GATEWAY_KEY"
+            ],
+            "doc": "https://runinfra.ai/docs",
+            "models": [
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3",
+                "ornith-ai/Ornith-1.5-35B-A3B",
+                "Inferact/Qwen3.8-2.4T-A95B-NVFP4"
+            ],
+            "model_patches": {
+                "zai-org/GLM-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "ornith-ai/Ornith-1.5-35B-A3B": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "sakana",
+            "name": "Sakana AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.sakana.ai/v1",
+            "env": [
+                "SAKANA_API_KEY"
+            ],
+            "doc": "https://console.sakana.ai/models",
+            "models": [
+                "sakana-namazu",
+                "fugu",
+                "fugu-ultra",
+                "fugu-ultra-20260615"
+            ]
+        },
+        {
+            "id": "sambanova",
+            "name": "SambaNova",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.sambanova.ai/v1",
+            "env": [
+                "SAMBANOVA_API_KEY"
+            ],
+            "doc": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models",
+            "models": [
+                "gpt-oss-120b",
+                "MiniMax-M3",
+                "Meta-Llama-3.3-70B-Instruct",
+                "DeepSeek-V3.1"
+            ]
+        },
+        {
+            "id": "sarvam",
+            "name": "Sarvam AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.sarvam.ai/v1",
+            "env": [
+                "SARVAM_API_KEY"
+            ],
+            "doc": "https://docs.sarvam.ai/api-reference-docs/getting-started/models",
+            "models": [
+                "sarvam-105b",
+                "sarvam-30b"
+            ],
+            "model_patches": {
+                "sarvam-105b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content",
+                        "maxTokensField": "max_tokens"
+                    }
+                }
+            }
+        },
+        {
+            "id": "scaleway",
+            "name": "Scaleway",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.scaleway.ai/v1",
+            "env": [
+                "SCALEWAY_API_KEY"
+            ],
+            "doc": "https://www.scaleway.com/en/docs/generative-apis/",
+            "models": [
+                "gpt-oss-120b",
+                "bge-multilingual-gemma2",
+                "deepseek-v4.1-flash-1017",
+                "mistral-small-3.2-24b-instruct-2506"
+            ]
+        },
+        {
+            "id": "scx-ai",
+            "name": "SCX.ai",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.scx.ai/v1",
+            "env": [
+                "SCX_API_KEY"
+            ],
+            "doc": "https://platform.scx.ai/docs",
+            "models": [
+                "gpt-oss-120b",
+                "MiniMax-M2.7",
+                "Qwen3.8-Max",
+                "GLM-5.2"
+            ],
+            "model_patches": {
+                "gpt-oss-120b": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "Qwen3.8-Max": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "stackit",
+            "name": "STACKIT",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1",
+            "env": [
+                "STACKIT_API_KEY"
+            ],
+            "doc": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models",
+            "models": [
+                "cortecs/Llama-3.3-70B-Instruct-FP8-Dynamic",
+                "intfloat/e5-mistral-7b-instruct",
+                "Qwen/Qwen3.6-27B",
+                "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8"
+            ]
+        },
+        {
+            "id": "standardcompute",
+            "name": "Standard Compute",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.stdcmpt.com/v1",
+            "env": [
+                "STANDARDCOMPUTE_API_KEY"
+            ],
+            "doc": "https://docs.standardcompute.com/models",
+            "models": [
+                "standardcompute",
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4-flash"
+            ],
+            "model_patches": {
+                "standardcompute": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_details"
+                    }
+                },
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_details"
+                    }
+                },
+                "deepseek/deepseek-v4-pro-0813": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_details"
+                    }
+                },
+                "deepseek/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_details"
+                    }
+                }
+            }
+        },
+        {
+            "id": "submodel",
+            "name": "submodel",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://llm.submodel.ai/v1",
+            "env": [
+                "SUBMODEL_INSTAGEN_ACCESS_KEY"
+            ],
+            "doc": "https://submodel.gitbook.io",
+            "models": [
+                "zai-org/GLM-4.5-Air",
+                "zai-org/GLM-4.5-FP8",
+                "deepseek-ai/DeepSeek-R1-0528",
+                "deepseek-ai/DeepSeek-V3.1"
+            ]
+        },
+        {
+            "id": "synthetic",
+            "name": "Synthetic",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.synthetic.new/openai/v1",
+            "env": [
+                "SYNTHETIC_API_KEY"
+            ],
+            "doc": "https://synthetic.new/pricing",
+            "models": [
+                "hf:MiniMaxAI/MiniMax-M3",
+                "hf:openai/gpt-oss-120b",
+                "hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+                "hf:moonshotai/Kimi-K2.7-Code"
+            ]
+        },
+        {
+            "id": "tempr",
+            "name": "Tempr Gateway",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.temprhq.io/v1",
+            "env": [
+                "TEMPR_API_KEY"
+            ],
+            "doc": "https://temprhq.io/docs/gateway-reference.html",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-flash",
+                "mistral/voxtral-small-latest",
+                "mistral/mistral-small-latest"
+            ]
+        },
+        {
+            "id": "tensorx",
+            "name": "TensorX",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.tensorx.ai/v1",
+            "env": [
+                "TENSORX_API_KEY"
+            ],
+            "doc": "https://docs.tensorx.ai/",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v4-pro-0813",
+                "deepseek/deepseek-v4.1-flash",
+                "deepseek/deepseek-r1-0528"
+            ]
+        },
+        {
+            "id": "the-grid-ai",
+            "name": "The Grid AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.thegrid.ai/v1",
+            "env": [
+                "THEGRID_API_KEY"
+            ],
+            "doc": "https://thegrid.ai/docs",
+            "models": [
+                "agent-standard",
+                "deepseek-pro-latest",
+                "agent-prime",
+                "glm-latest"
+            ],
+            "model_patches": {
+                "agent-standard": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-pro-latest": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "agent-prime": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "glm-latest": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "tinfoil",
+            "name": "Tinfoil",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.tinfoil.sh/v1",
+            "env": [
+                "TINFOIL_API_KEY"
+            ],
+            "doc": "https://docs.tinfoil.sh",
+            "models": [
+                "deepseek-v4-1-flash",
+                "gpt-oss-120b",
+                "kimi-k3-1-pro",
+                "glm-5-3"
+            ]
+        },
+        {
+            "id": "umans-ai",
+            "name": "Umans AI",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.code.umans.ai/v1",
+            "env": [
+                "UMANS_AI_API_KEY"
+            ],
+            "doc": "https://app.umans.ai/offers/code/docs/orgs",
+            "models": [
+                "umans-flash",
+                "umans-glm-5.3-flash",
+                "umans-deepseek-v4.1-flash-1017",
+                "umans-glm-5.3"
+            ],
+            "model_patches": {
+                "umans-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "umans-glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "umans-deepseek-v4.1-flash-1017": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "umans-glm-5.3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "upstage",
+            "name": "Upstage",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.upstage.ai/v1/solar",
+            "env": [
+                "UPSTAGE_API_KEY"
+            ],
+            "doc": "https://developers.upstage.ai/docs/apis/chat",
+            "models": [
+                "solar-pro3",
+                "solar-mini4",
+                "solar-pro2",
+                "solar-mini"
+            ]
+        },
+        {
+            "id": "vancine",
+            "name": "Vancine",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://vancine.com/v1",
+            "env": [
+                "VANCINE_API_KEY"
+            ],
+            "doc": "https://vancine.com/docs",
+            "models": [
+                "qwen3.8-flash",
+                "MiniMax-M3",
+                "deepseek-v4.1-flash",
+                "glm-5.3-flash"
+            ],
+            "model_patches": {
+                "qwen3.8-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "MiniMax-M3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "vispark",
+            "name": "Vispark",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.lab.vispark.in/v1",
+            "env": [
+                "VISPARK_LAB_API_KEY"
+            ],
+            "doc": "https://lab.vispark.in/#vision",
+            "models": [
+                "vispark/vision-large",
+                "vispark/vision-medium",
+                "vispark/vision-small"
+            ]
+        },
+        {
+            "id": "vultr",
+            "name": "Vultr",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.vultrinference.com/v1",
+            "env": [
+                "VULTR_API_KEY"
+            ],
+            "doc": "https://api.vultrinference.com/",
+            "models": [
+                "mimo-v2.6-flash-rl",
+                "minimax-m3",
+                "deepseek-v4.1-flash",
+                "nemotron-3.5-content-safety"
+            ]
+        },
+        {
+            "id": "wafer.ai",
+            "name": "Wafer",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://pass.wafer.ai/v1",
+            "env": [
+                "WAFER_API_KEY"
+            ],
+            "doc": "https://docs.wafer.ai/wafer-pass",
+            "models": [
+                "glm5.2-fast",
+                "MiniMax-M3",
+                "GLM-5.1",
+                "Kimi-K2.6"
+            ]
+        },
+        {
+            "id": "wallaby",
+            "name": "Wallaby",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.wallabytoken.com/v1",
+            "env": [
+                "WALLABY_API_KEY"
+            ],
+            "doc": "https://wallabytoken.com/docs",
+            "models": [
+                "moonshotai/kimi-k3"
+            ],
+            "model_patches": {
+                "moonshotai/kimi-k3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "wally",
+            "name": "Wally",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://inference.runanywhere.ai/v1",
+            "env": [
+                "WALLY_API_KEY"
+            ],
+            "doc": "https://docs.runanywhere.ai/wally-cloud/api",
+            "models": [
+                "minimax-m3",
+                "deepseek-v4.1-flash",
+                "deepseek-v4-pro-fast",
+                "glm-5.3-flash"
+            ],
+            "model_patches": {
+                "minimax-m3": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek-v4-pro-fast": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "glm-5.3-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "wandb",
+            "name": "CoreWeave",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.inference.wandb.ai/v1",
+            "env": [
+                "WANDB_API_KEY"
+            ],
+            "doc": "https://docs.wandb.ai/inference",
+            "models": [
+                "reflection/Beam-1.0-501B-A23B",
+                "zai-org/GLM-5.3-Flash",
+                "zai-org/GLM-5.3",
+                "zai-org/GLM-5.2"
+            ]
+        },
+        {
+            "id": "xpersona",
+            "name": "Xpersona",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://www.xpersona.co/v1",
+            "env": [
+                "XPERSONA_API_KEY"
+            ],
+            "doc": "https://www.xpersona.co/docs",
+            "models": [
+                "gpt-5.6-terra",
+                "claude-haiku-4-5",
+                "gpt-5.4",
+                "gpt-5.4-mini"
+            ],
+            "model_patches": {
+                "gpt-5.6-terra": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "claude-haiku-4-5": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "gpt-5.4": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "gpt-5.4-mini": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "zeldoc",
+            "name": "Zeldoc",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://api.zeldoc.ai/v1",
+            "env": [
+                "ZELDOC_API_KEY"
+            ],
+            "doc": "https://docs.zeldoc.ai",
+            "models": [
+                "zdev"
+            ],
+            "model_patches": {
+                "zdev": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        },
+        {
+            "id": "zenifra",
+            "name": "Zenifra",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://ai.zenifra.com/v1",
+            "env": [
+                "ZENIFRA_AI_KEY"
+            ],
+            "doc": "https://docs.zenifra.com",
+            "models": [
+                "alibaba/qwen3.6-35b-a3b"
+            ]
+        },
+        {
+            "id": "zenmux",
+            "name": "ZenMux",
+            "group": "global",
+            "protocol": "openai",
+            "base_url": "https://zenmux.ai/api/v1",
+            "env": [
+                "ZENMUX_API_KEY"
+            ],
+            "doc": "https://docs.zenmux.ai",
+            "models": [
+                "deepseek/deepseek-v4-pro",
+                "deepseek/deepseek-v3.2-exp",
+                "deepseek/deepseek-v4-flash",
+                "deepseek/deepseek-v4.1-flash"
+            ],
+            "model_patches": {
+                "deepseek/deepseek-v4-pro": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                },
+                "deepseek/deepseek-v4.1-flash": {
+                    "compatibility": {
+                        "reasoningField": "reasoning_content"
+                    }
+                }
+            }
+        }
+    ]
+}

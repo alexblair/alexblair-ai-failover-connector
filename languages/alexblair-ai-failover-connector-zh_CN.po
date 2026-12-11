@@ -1,0 +1,832 @@
+msgid ""
+msgstr ""
+
+
+
+msgid "API Key encryption"
+msgstr "API Key 加密"
+
+msgid "API base URL"
+msgstr "API 基础地址"
+
+msgid "The WP_SECRETS_KEY in wp-config.php is invalid (empty, a placeholder, or the same as another key). Please fix it manually."
+msgstr "wp-config.php 中的 WP_SECRETS_KEY 无效（为空、占位符或与其它密钥相同），请手动修正。"
+
+msgid "The WP_SECRETS_KEY in wp-config.php is invalid (empty, a placeholder, or the same as another key). Please fix it manually before saving."
+msgstr "wp-config.php 中的 WP_SECRETS_KEY 无效（为空、占位符或与其它密钥相同），请手动修正后再保存。"
+
+msgid "· No vision"
+msgstr "· 无视觉"
+
+msgid "· Vision supported (text+image)"
+msgstr "· 视觉支持（text+image）"
+
+msgid "「Test connection」and「Detect available models」save the current connection settings first, so the endpoint you test is the one the AI Client uses.「Initialize model parameters」re-reads the endpoint and discards all manual changes (including enabled/disabled states); the catalog is rebuilt from the endpoint data only."
+msgstr "「测试连接」与「检测可用模型」会先保存上面的连接设置，确保检测到的地址与 WordPress AI 实际使用的地址一致。「初始化模型参数」会重新读取接口并清除所有人工修改（包括启用/禁用状态），全部以接口返回的数据为唯一依据。"
+
+msgid "Context window"
+msgstr "上下文窗口"
+
+msgid "Discard all manual changes and rebuild the model catalog from the endpoint"
+msgstr "丢弃全部人工修改，按接口返回数据重建模型目录"
+
+msgid "Temporary file content check failed"
+msgstr "临时文件内容校验失败"
+
+msgid "Never detected"
+msgstr "从未检测"
+
+msgid "Model selection is controlled by the WordPress AI plugin: open Settings → AI, click the Developer Tools icon, enable「Model selection」, then choose a provider and model for each feature. To use this connector, select it as the provider and pick an enabled model above."
+msgstr "使用哪个模型由 WordPress AI 插件决定：进入「设置 → AI」，点右上角「Developer Tools」扳手图标，勾选「Model selection」，然后每个功能下会出现 Provider / Model 选择器。想让本连接器生效，Provider 请选择「opencodego」并选定上方启用的模型。"
+
+msgid "Save model settings"
+msgstr "保存模型配置"
+
+msgid "Save settings"
+msgstr "保存设置"
+
+msgid "Select none"
+msgstr "全不选"
+
+msgid "Select all"
+msgstr "全选"
+
+msgid "OpenAI-compatible root URL, usually ending in /v1. /models and /chat/completions are appended automatically."
+msgstr "兼容 OpenAI 的根地址，通常包含 /v1。会自动拼接 /models、/chat/completions 等路径。"
+
+msgid "Failed to write wp-config.php: %s. Please manually add define( 'WP_SECRETS_KEY', '...' ); below the salts."
+msgstr "写入 wp-config.php 失败：%s。请手动在 salts 下方添加 define( 'WP_SECRETS_KEY', '...' );"
+
+msgid "Initialize model parameters"
+msgstr "初始化模型参数"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "Enable (allow writing WP_SECRETS_KEY to wp-config.php)"
+msgstr "启用（允许在 wp-config.php 中写入 WP_SECRETS_KEY）"
+
+msgid "Chinese providers"
+msgstr "国内直连"
+
+msgid "Global services"
+msgstr "国际服务"
+
+msgid "Image generation"
+msgstr "图像生成"
+
+msgid "Image"
+msgstr "图片"
+
+msgid "Chat history"
+msgstr "多轮对话"
+
+msgid "Actual request:"
+msgstr "实际请求："
+
+msgid "Display name"
+msgstr "显示名称"
+
+msgid "Embeddings"
+msgstr "嵌入"
+
+msgid "Tool calling"
+msgstr "工具调用"
+
+msgid "%1$d of %2$d enabled"
+msgstr "已启用 %1$d / 共 %2$d 个"
+
+msgid "WP_SECRETS_KEY has been generated and written to wp-config.php. On the next page load the AI plugin will store API keys encrypted (no longer in plain text in the database)."
+msgstr "已自动生成 WP_SECRETS_KEY 并写入 wp-config.php。下次页面加载时，AI 插件会把 API Key 加密存储（数据库中不再明文保存）。"
+
+msgid "The current encryption master key is invalid and old keys cannot be decrypted. Please re-enter the API key and save again."
+msgstr "当前加密主密钥已失效，旧 Key 无法解密。请重新输入 API Key 后再保存。"
+
+msgid "wp-config.php not found; key encryption could not be enabled."
+msgstr "找不到 wp-config.php，未能启用密钥加密。"
+
+msgid "Filter by model ID / name"
+msgstr "按模型 ID / 名称筛选"
+
+msgid "Filter by model ID or name"
+msgstr "按模型 ID 或名称筛选"
+
+msgid "Reasoning"
+msgstr "推理"
+
+msgid "Supports text+image input"
+msgstr "支持 text+image 图片输入"
+
+msgid "Text"
+msgstr "文本"
+
+msgid "Text generation"
+msgstr "文本生成"
+
+msgid "Text-to-speech"
+msgstr "文本转语音"
+
+msgid "Document"
+msgstr "文档"
+
+msgid "Connectivity test with the new API key failed: %s. No settings or data were changed."
+msgstr "新 API Key 连通性测试失败：%s。配置与已有数据均未改动。"
+
+msgid "Could not initialize WP_Filesystem; wp-config.php was not written."
+msgstr "无法初始化 WP_Filesystem，未能写入 wp-config.php。"
+
+msgid "Could not find a safe insertion point in wp-config.php; the file was not changed."
+msgstr "无法定位 wp-config.php 中安全的插入位置，未改动文件。"
+
+msgid "Could not replace wp-config.php"
+msgstr "无法替换 wp-config.php"
+
+msgid "No vision"
+msgstr "无视觉"
+
+msgid "Old encrypted credentials can no longer be decrypted. Please re-enter the API key on the settings page to rebuild encryption."
+msgstr "旧加密凭证仍无法解密。请在设置页重新输入 API Key 以重建加密。"
+
+msgid "Old encrypted credentials could not be decrypted; encryption was rebuilt with the new key that passed the connectivity test (%d models found). Other settings are unchanged; the new key will be stored encrypted on the next page load."
+msgstr "旧加密凭证已无法解密，已用通过连通性测试的新 Key 重建加密（发现 %d 个模型）。其它设置未变；新 Key 将在下次页面加载后加密存储。"
+
+msgid "The provider name shown in the WordPress AI interface."
+msgstr "显示在 WordPress AI 界面中的服务商名称。"
+
+msgid "Max output"
+msgstr "最大输出"
+
+msgid "Last detection: %s. Each model is a card showing all 8 capabilities, 5 input/output modalities and every feature flag from the endpoint; narrow screens use one column. Use the toolbar to filter, enable models and correct values.「Image」means image generation; image input is shown by the「Vision」badge or「Input modalities → Image」(WordPress requires text+image for vision). Re-detection keeps only fields you changed and refreshes the rest."
+msgstr "最近一次检测：%s。每个模型一张卡片，全量展示上游提供的 8 种能力、5 种输入/输出模态与全部特性标记；窄屏自动改为单列，可用工具栏筛选并勾选启用、人工修正。「图像」专指图像生成；能否读取图片看「视觉」标识或「输入模态 → 图片」（WordPress 按 text+image 判定视觉）。重新检测只保留你改过的项，未改动的字段会自动刷新。"
+
+msgid "Provider preset"
+msgstr "服务商预设"
+
+msgid "Insufficient permissions; wp-config.php was not changed."
+msgstr "权限不足，未修改 wp-config.php。"
+
+msgid "Insufficient permissions; no settings were changed."
+msgstr "权限不足，未修改任何配置。"
+
+msgid "Source"
+msgstr "来源"
+
+msgid "Verify SSL certificate"
+msgstr "校验 SSL 证书"
+
+msgid "Detect available models"
+msgstr "检测可用模型"
+
+msgid "Models and capabilities"
+msgstr "模型与能力"
+
+msgid "Model list"
+msgstr "模型列表"
+
+msgid "One「Header: Value」per line. Can override the default Authorization / Content-Type for x-api-key style services."
+msgstr "每行一个「Header: Value」，可覆盖默认的 Authorization / Content-Type，用于适配 x-api-key 等方言。"
+
+msgid "Note: the current URL has no path (such as /v1). Most OpenAI-compatible services need /v1, otherwise requests go to the wrong path."
+msgstr "注意：当前地址没有路径（如 /v1）。多数 OpenAI 兼容服务需要带 /v1，否则会请求到错误路径。"
+
+msgid "Streaming"
+msgstr "流式"
+
+msgid "Test connection"
+msgstr "测试连接"
+
+msgid "Temperature"
+msgstr "温度"
+
+msgid "Feature flags"
+msgstr "特性标记"
+
+msgid "Failed to generate a random key (random_bytes unavailable)."
+msgstr "生成随机密钥失败（random_bytes 不可用）。"
+
+msgid "Leave blank to keep the saved key. It uses the same option as Settings → Connectors and is protected by the key encryption experiment."
+msgstr "留空表示不修改已保存的 Key。保存后与「设置 → 连接器」共用同一个 option，并受密钥加密实验保护。"
+
+msgid "Directory is not writable or the temporary file could not be written"
+msgstr "目录不可写或临时文件写入失败"
+
+msgid "Structured output"
+msgstr "结构化输出"
+
+msgid "Caching"
+msgstr "缓存"
+
+msgid "Web search"
+msgstr "联网搜索"
+
+msgid "Aggregators / gateways"
+msgstr "聚合 / 网关"
+
+msgid "Capabilities"
+msgstr "能力"
+
+msgid "Custom / enter manually"
+msgstr "自定义 / 手动填写"
+
+msgid "Custom request headers"
+msgstr "自定义请求头"
+
+msgid "Vision"
+msgstr "视觉"
+
+msgid "Video"
+msgstr "视频"
+
+msgid "Video generation"
+msgstr "视频生成"
+
+msgid "Settings saved."
+msgstr "设置已保存。"
+
+msgid "Speech generation"
+msgstr "语音生成"
+
+msgid "Could not read wp-config.php; check file permissions."
+msgstr "读取 wp-config.php 失败，请检查文件权限。"
+
+msgid "Timeout (seconds)"
+msgstr "超时（秒）"
+
+msgid "Input modalities"
+msgstr "输入模态"
+
+msgid "Output modalities"
+msgstr "输出模态"
+
+msgid "No model data yet. Click「Detect available models」to start."
+msgstr "还没有模型数据，点击「检测可用模型」开始。"
+
+msgid "Connection settings"
+msgstr "连接设置"
+
+msgid "Selecting a preset fills in the base URL, display name and recommended models; then just enter the API key and click「Detect available models」。Source: models.dev (MIT)."
+msgstr "选择预设会自动填入基础地址、展示名称与推荐模型；之后只需填 API Key 并点击「检测可用模型」。数据源：models.dev（MIT）。"
+
+msgid "Music generation"
+msgstr "音乐生成"
+
+msgid "Audio"
+msgstr "音频"
+
+msgid "Off by default. Only when checked will saving settings generate WP_SECRETS_KEY in wp-config.php in the official format, so the AI plugin can store API keys encrypted; when unchecked the plugin never touches wp-config.php. Existing keys are neither deleted nor overwritten."
+msgstr "默认关闭。只有勾选后，保存设置时才会按官方格式在 wp-config.php 中生成 WP_SECRETS_KEY，供 AI 插件加密存储 API Key；未勾选时插件绝不改动 wp-config.php。已有密钥不会被删除或覆盖。"
+
+msgid "(full list; Image = image generation)"
+msgstr "（全量，图像=图像生成）"
+
+msgid "The /models endpoint did not return a valid model list."
+msgstr "/models 未返回合法模型列表。"
+
+msgid "The OpenAI-compatible provider has no API base URL configured."
+msgstr "OpenAI 兼容 provider 未配置 API 基础地址。"
+
+msgid "No model list found in the response (data field): "
+msgstr "响应中未找到模型列表（data 字段）："
+
+msgid "The base URL must use http or https."
+msgstr "基础地址必须使用 http 或 https。"
+
+msgid "Initialized %d models from the endpoint; all manual changes were cleared."
+msgstr "已按接口返回数据初始化 %d 个模型，所有人工修改已清除。"
+
+msgid "Endpoint returned HTTP %d: %s"
+msgstr "接口返回 HTTP %d：%s"
+
+msgid "The endpoint did not return valid JSON: "
+msgstr "接口返回的不是合法 JSON："
+
+msgid "The endpoint returned an empty model list."
+msgstr "接口返回的模型列表为空。"
+
+msgid "Permission denied."
+msgstr "权限不足。"
+
+msgid "The server returned HTTP %d."
+msgstr "服务端返回 HTTP %d。"
+
+msgid "Detection complete: %d models found."
+msgstr "检测完成，共 %d 个模型。"
+
+msgid "Please enter the API base URL first."
+msgstr "请先填写 API 基础地址。"
+
+msgid "Please enter the API base URL."
+msgstr "请填写 API 基础地址。"
+
+msgid "Request failed: "
+msgstr "请求失败："
+
+msgid "Connected: %d models found. Connection settings were saved as well."
+msgstr "连接成功，发现 %d 个模型。连接设置已一并保存。"
+
+msgid "Interface language"
+msgstr "界面语言"
+
+msgid "Follow WordPress"
+msgstr "跟随 WordPress"
+
+msgid "Simplified Chinese"
+msgstr "简体中文"
+
+msgid "Traditional Chinese"
+msgstr "繁体中文"
+
+msgid "English"
+msgstr "英语"
+
+msgid "Changes take effect after saving and reloading the page."
+msgstr "保存并刷新页面后生效。"
+
+msgid "Anthropic protocol"
+msgstr "Anthropic 协议"
+
+msgid "Compatibility patch modules"
+msgstr "兼容性补丁模块"
+
+msgid "Patches are optional and can be disabled per module or per preset."
+msgstr "补丁是可选功能，可按模块或按预设分别关闭。"
+
+msgid "Disabled presets (comma-separated)"
+msgstr "禁用该模块的预设 ID（逗号分隔）"
+
+msgid "Enable patch debug log (keys are never recorded)"
+msgstr "启用补丁调试记录（不会记录密钥）"
+
+msgid "Clear log"
+msgstr "清空记录"
+
+msgid "No patch activity recorded."
+msgstr "暂无补丁活动记录。"
+
+msgid "Recent patch activity"
+msgstr "最近的补丁活动"
+
+msgid "Module"
+msgstr "模块"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "AI Pool"
+msgstr "AI Pool"
+
+msgid "AI Pool — routing and failover"
+msgstr "AI Pool — 路由与故障转移"
+
+msgid "Configure multiple accounts. The list order is the priority: enabled accounts are tried from top to bottom, and the next candidate is used when a request fails with a retryable error."
+msgstr "配置多个账号。列表顺序就是优先级：启用账号从上到下依次尝试，请求失败且错误可重试时自动使用下一个候选。"
+
+msgid "Accounts"
+msgstr "账号"
+
+msgid "Accounts (top = highest priority)"
+msgstr "账号（越靠上优先级越高）"
+
+msgid "Higher rows have higher priority. Disable an account to keep its settings without using it. Changes are saved when you click「Save pool settings」."
+msgstr "越靠上的账号优先级越高。停用账号会保留设置但不参与路由。点击「保存池设置」后生效。"
+
+msgid "Priority is the order of these cards. The first enabled account is the primary account and is mirrored to the core Connectors card. Requests are tried in this order; failed accounts enter a cooldown and are moved to the end of the fallback chain."
+msgstr "卡片顺序就是优先级。第一个启用账号是主账号，并同步到核心连接器卡片。请求按此顺序尝试；失败账号会进入冷却并被移到候选链末尾。"
+
+msgid "+ Add account"
+msgstr "添加账号"
+
+msgid "Selection strategy"
+msgstr "选择策略"
+
+msgid "Priority (top account first)"
+msgstr "优先级（总是先试最上面的账号）"
+
+msgid "Round-robin (spread requests across accounts)"
+msgstr "轮询（在账号之间分摊请求）"
+
+msgid "Round-robin rotates the starting account between requests; it never sends one prompt to multiple models in parallel."
+msgstr "轮询会在请求之间轮换起始账号；它不会把同一个提示词并行发给多个模型。"
+
+msgid "Max attempts per request"
+msgstr "单次请求最大尝试次数"
+
+msgid "How many candidates may be tried for one request (1–5). Includes the primary candidate."
+msgstr "一次请求最多尝试几个候选（1–5），包含主候选。"
+
+msgid "Cooldown after failure (seconds)"
+msgstr "失败后的冷却时间（秒）"
+
+msgid "Failed accounts are moved to the back of the chain for this long. 401/403 always cool down for at least 10 minutes; 429 for at least 60 seconds."
+msgstr "失败账号在这段时间内会被排到候选链末尾。401/403 至少冷却 10 分钟；429 至少冷却 60 秒。"
+
+msgid "Retry behaviour"
+msgstr "重试行为"
+
+msgid "Switch account on network errors / timeouts"
+msgstr "网络错误/超时时切换账号"
+
+msgid "Also switch on 400/422 (usually a prompt or parameter problem)"
+msgstr "400/422 也切换（通常是提示词或参数问题）"
+
+msgid "Failover HTTP statuses"
+msgstr "触发故障转移的 HTTP 状态码"
+
+msgid "Comma-separated. 5xx are always retried. Common values: 401, 402, 403, 404, 408, 409, 429, 500, 502, 503, 504."
+msgstr "逗号分隔。5xx 始终会重试。常用值：401, 402, 403, 404, 408, 409, 429, 500, 502, 503, 504。"
+
+msgid "Recent routing activity"
+msgstr "最近路由活动"
+
+msgid "The last 20 attempts, newest first. API keys and request/response bodies are never logged."
+msgstr "最近 20 次尝试，最新在前。不会记录 API Key、请求体或响应正文。"
+
+msgid "No routing activity yet."
+msgstr "暂无路由活动。"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "Model"
+msgstr "模型"
+
+msgid "Attempt"
+msgstr "尝试"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Time (ms)"
+msgstr "耗时（毫秒）"
+
+msgid "Error"
+msgstr "错误"
+
+msgid "Clear the log when saving"
+msgstr "保存时清空日志"
+
+msgid "Save pool settings"
+msgstr "保存池设置"
+
+msgid "Pool settings saved."
+msgstr "池设置已保存。"
+
+msgid "Primary"
+msgstr "主账号"
+
+msgid "Protocol"
+msgstr "协议"
+
+msgid "OpenAI compatible"
+msgstr "OpenAI 兼容"
+
+msgid "Anthropic messages"
+msgstr "Anthropic messages"
+
+msgid "Manual models (only in manual model mode)"
+msgstr "手动模型（仅手动模型模式使用）"
+
+msgid "Detect models"
+msgstr "检测模型"
+
+msgid "Account models: %1$d. Last detection: %2$s."
+msgstr "账号模型：%1$d 个。最近检测：%2$s。"
+
+msgid "never"
+msgstr "从未"
+
+msgid "Cooling down for %d seconds."
+msgstr "冷却中，剩余 %d 秒。"
+
+msgid "Last error: %s"
+msgstr "最近错误：%s"
+
+msgid "Last success: %s"
+msgstr "最近成功：%s"
+
+msgid "The saved key cannot be decrypted (WP_SECRETS_KEY changed?). Re-enter it."
+msgstr "已保存的 Key 无法解密（WP_SECRETS_KEY 变过？），请重新输入。"
+
+msgid "Saved key: %s (leave blank to keep)"
+msgstr "已保存：%s（留空保持不变）"
+
+msgid "Paste the API key"
+msgstr "粘贴 API Key"
+
+msgid "Paste the API key, e.g. sk-..."
+msgstr "粘贴 API Key，例如 sk-..."
+
+msgid "Account name"
+msgstr "账号名称"
+
+msgid "Working…"
+msgstr "处理中…"
+
+msgid "Request failed."
+msgstr "请求失败。"
+
+msgid "Remove this account?"
+msgstr "删除这个账号？"
+
+msgid "This is the last account. Removing it disconnects the connector. Continue?"
+msgstr "这是最后一个账号，删除后连接器将断开。继续？"
+
+msgid "Remove this account? Its detected models and health history will be deleted."
+msgstr "删除这个账号？它检测到的模型和健康记录也会删除。"
+
+msgid "This is the last account. Removing it disconnects the plugin from WordPress AI. Continue?"
+msgstr "这是最后一个账号，删除后插件将与 WordPress AI 断开。继续？"
+
+msgid "Saving and testing…"
+msgstr "保存并测试…"
+
+msgid "Detecting models…"
+msgstr "检测模型中…"
+
+msgid "Unknown error"
+msgstr "未知错误"
+
+msgid "Protocol filled from the preset."
+msgstr "已按预设填充协议。"
+
+msgid "Connected: %d models found."
+msgstr "连接成功：找到 %d 个模型。"
+
+msgid "Detection complete: %d models found for this account."
+msgstr "检测完成：该账号找到 %d 个模型。"
+
+msgid "Could not save this account."
+msgstr "无法保存该账号。"
+
+msgid "Primary account connection"
+msgstr "主账号连接"
+
+msgid "These fields edit the primary (first enabled) account. To add more accounts, reorder them, or configure failover, open the AI Pool page."
+msgstr "这里编辑主账号（第一个启用账号）。要添加更多账号、调整顺序或配置故障转移，请打开 AI Pool 页面。"
+
+msgid "AI Pool: accounts, priority & failover"
+msgstr "AI Pool：账号、优先级与故障转移"
+
+msgid "%1$d account(s) configured, %2$d enabled. The primary account below is the first enabled account; additional accounts and the routing strategy are managed on the AI Pool page."
+msgstr "已配置 %1$d 个账号，启用 %2$d 个。下方是主账号（第一个启用账号）；更多账号与路由策略在 AI Pool 页面管理。"
+
+msgid "Fallback models"
+msgstr "替补模型"
+
+msgid "If this model fails with a retryable error, try these model IDs next. Use「account-id:model-id」to pin a specific account. The accounts that provide the same model are always tried first."
+msgstr "如果该模型遇到可重试错误，接下来尝试这些模型 ID。可用「account-id:model-id」指定账号。提供同一模型的账号总是优先尝试。"
+
+msgid "This account provides the model"
+msgstr "该账号提供此模型"
+
+msgid "No detected account provides this model yet; the primary account is used."
+msgstr "还没有账号检测到此模型；将使用主账号。"
+
+msgid "Primary only"
+msgstr "仅主账号"
+
+msgid "Move up"
+msgstr "上移"
+
+msgid "Move down"
+msgstr "下移"
+
+msgid "Remove"
+msgstr "删除"
+
+msgid "WP_SECRETS_KEY is not defined, so additional account keys are stored in plain text (the same as WordPress connectors without the key-encryption experiment). Enable「API Key encryption」on the main settings page to encrypt them."
+msgstr "未定义 WP_SECRETS_KEY，因此额外账号的 Key 以明文存储（与未启用 Key 加密实验的 WordPress 连接器一致）。可在主设置页启用「API Key 加密」。"
+
+msgid "AI Pool settings saved."
+msgstr "AI Pool 设置已保存。"
+
+msgid "Weight (round-robin)"
+msgstr "权重（轮询）"
+
+msgid "Preferred account"
+msgstr "首选账号"
+
+msgid "Automatic (priority / round-robin)"
+msgstr "自动（优先级 / 轮询）"
+
+msgid "Clear cooldown"
+msgstr "清除冷却"
+
+msgid "Cooldown cleared."
+msgstr "冷却已清除。"
+
+msgid "Route diagnostics (no network)"
+msgstr "路由诊断（不发送网络请求）"
+
+msgid "Preview the candidate chain without sending any request. Tick accounts under「Simulate failures」to see what happens when they are unavailable."
+msgstr "预览候选链而不发送任何请求。勾选「模拟失败」中的账号，看看它们不可用时会怎样。"
+
+msgid "Choose a model…"
+msgstr "选择模型…"
+
+msgid "Run diagnostic"
+msgstr "运行诊断"
+
+msgid "Test all accounts"
+msgstr "测试全部账号"
+
+msgid "Simulate failures"
+msgstr "模拟失败"
+
+msgid "Building the candidate chain…"
+msgstr "正在生成候选链…"
+
+msgid "No candidates. Check that the model and its accounts are enabled."
+msgstr "没有候选。请检查模型和账号是否已启用。"
+
+msgid "Testing accounts…"
+msgstr "正在测试账号…"
+
+msgid "healthy"
+msgstr "健康"
+
+msgid "cooling %d s"
+msgstr "冷却中 %d 秒"
+
+msgid "Candidate chain"
+msgstr "候选链"
+
+msgid "Account test results"
+msgstr "账号测试结果"
+
+msgid "Simulated failures: "
+msgstr "模拟失败："
+
+msgid "disabled"
+msgstr "已停用"
+
+msgid "%s: not detected in the catalog yet."
+msgstr "%s：目录中尚未检测到。"
+
+msgid "%1$s is missing %2$s."
+msgstr "%1$s 缺少 %2$s。"
+
+msgid "The preferred account does not currently provide this model (or is disabled), so the pin is ignored."
+msgstr "首选账号当前未提供此模型（或已停用），因此该 pin 会被忽略。"
+
+msgid "%s uses a different protocol and will be skipped."
+msgstr "%s 使用不同协议，将被跳过。"
+
+msgid "Relative cost"
+msgstr "相对成本"
+
+msgid "Cost (cheapest account first)"
+msgstr "费用优先（最便宜的账号先试）"
+
+msgid "Hedge timeout (seconds)"
+msgstr "对冲超时（秒）"
+
+msgid "0 = off. The first candidate is given this timeout; if it does not answer, the next candidate starts immediately. This is a timeout-based hedge, not parallel racing."
+msgstr "0 = 关闭。首个候选只给这个超时；如果没响应，立刻开始下一个候选。这是基于超时的对冲，不是并行竞速。"
+
+msgid "Feature pools"
+msgstr "功能池"
+
+msgid "A pool exposes a virtual model (alexblair_ai_failover_pool_<id>) that limits routing to the selected accounts and maps to one real model. Pick the virtual model per feature in the WordPress AI Developer Tools to give each feature its own pool."
+msgstr "一个池会暴露一个虚拟模型（alexblair_ai_failover_pool_<id>），把路由限制到选定账号，并映射到一个真实模型。在 WordPress AI 的开发者工具里为每个功能选择对应的虚拟模型，就能让不同功能使用不同池。"
+
+msgid "+ Add pool"
+msgstr "+ 添加池"
+
+msgid "Pool name"
+msgstr "池名称"
+
+msgid "Real model"
+msgstr "真实模型"
+
+msgid "Accounts (empty = all enabled)"
+msgstr "账号（留空 = 所有启用账号）"
+
+msgid "Custom mode: enter the base URL manually; you can click「Test connection」to verify."
+msgstr "自定义模式：请手动填写基础地址；可点击「测试连接」验证。"
+
+msgid "Connection failed."
+msgstr "连接失败。"
+
+msgid "Connected: detected %2$d models via %1$s."
+msgstr "连接成功：通过 %1$s 检测到 %2$d 个模型。"
+
+msgid "Connected: %d models detected."
+msgstr "连接成功：检测到 %d 个模型。"
+
+msgid "Connection failed: %s"
+msgstr "连接失败：%s"
+
+msgid "Connector settings saved."
+msgstr "连接器设置已保存。"
+
+msgid "Save failed. Please check the settings."
+msgstr "保存失败，请检查设置。"
+
+msgid "Connector removed."
+msgstr "连接器已移除。"
+
+msgid "Removal failed."
+msgstr "移除失败。"
+
+msgid "Connected"
+msgstr "已连接"
+
+msgid "Checking…"
+msgstr "检测中…"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Set up"
+msgstr "设置"
+
+msgid "Header name"
+msgstr "Header 名称"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Selecting a preset fills in the base URL, display name and recommended models; just enter the API key. Source: models.dev (MIT)."
+msgstr "选择后自动填入地址、展示名与推荐模型；只需输入 API Key。数据源：models.dev（MIT）。"
+
+msgid "API base URL (including /v1)"
+msgstr "API 基础地址（含 /v1）"
+
+msgid "Models are detected automatically after typing; local and private addresses are supported."
+msgstr "输入后会自动探测模型；本地或内网地址也可使用。"
+
+msgid "Optional. Leave blank to keep the saved key."
+msgstr "可选。留空表示不修改已保存的 Key。"
+
+msgid "Model selection mode"
+msgstr "模型选择方式"
+
+msgid "Auto-detect all models"
+msgstr "自动探测全部模型"
+
+msgid "Specify models manually"
+msgstr "手工指定模型"
+
+msgid "Detected models (select to enable)"
+msgstr "探测到的模型（勾选启用）"
+
+msgid "Other models"
+msgstr "其他模型"
+
+msgid "Comma-separated model IDs not listed above."
+msgstr "用逗号分隔上面未列出的模型 ID。"
+
+msgid "Advanced options"
+msgstr "高级选项"
+
+msgid "Timeout (seconds, 5–120)"
+msgstr "超时（秒，5–120）"
+
+msgid "Disable thinking / reasoning blocks"
+msgstr "关闭 thinking / 推理块"
+
+msgid "For reasoning models such as Qwen and DeepSeek-R1."
+msgstr "适用于 Qwen、DeepSeek-R1 等推理模型。"
+
+msgid "Enable R1 message format"
+msgstr "启用 R1 消息格式"
+
+msgid "Fold the system prompt into the first user message."
+msgstr "把系统提示折叠进第一条用户消息。"
+
+msgid "Model supports image input"
+msgstr "模型支持图片输入"
+
+msgid "Add header"
+msgstr "添加请求头"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Remove connector"
+msgstr "移除连接器"
+
+msgid "Initialize model parameters?\\n\\nAll manual changes (capabilities, modalities, context window, and enabled/disabled states) will be cleared. The catalog will be rebuilt from the endpoint data only."
+msgstr "确定初始化模型参数吗？\\n\\n所有人工修改（能力、输入/输出模态、上下文窗口，以及启用/禁用状态）都会被清除，模型目录将完全以接口返回的数据为准。"
+
+msgid "Key environment variable: "
+msgstr "Key 环境变量："
+
+msgid "Recommended models: "
+msgstr "推荐模型："
+
+msgid "Docs: "
+msgstr "文档："
+
+msgid "Enabled "
+msgstr "已启用 "
+
+msgid " / Total "
+msgstr " / 共 "
+
+msgid "No matching models"
+msgstr "没有匹配的模型"

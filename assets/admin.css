@@ -1,0 +1,587 @@
+/**
+ * AlexBlair AI Failover Connector：设置页样式。
+ *
+ * 设计目标：
+ * 1) 模型参数从「10 列大表」改为响应式卡片：移动端单列、平板双列、宽屏 PC 三列；
+ * 2) 所有输入框按容器宽度伸缩，长模型 ID 可换行，数字框足够宽（原 .small-text 仅 50px，
+ *    6 位上下文窗口会被裁切）；
+ * 3) 复选框标签做成可点按的 chip，增大触控面积，信息一项不丢。
+ */
+
+/* --------------------------------------------------------------------------
+ * 1. 连接设置区：让长地址 / 长 Key / 多行请求头在窄屏也能完整显示
+ * -------------------------------------------------------------------------- */
+
+.alexblair-ai-failover-wrap input[type="text"],
+.alexblair-ai-failover-wrap input[type="url"],
+.alexblair-ai-failover-wrap input[type="password"],
+.alexblair-ai-failover-wrap input[type="number"],
+.alexblair-ai-failover-wrap textarea {
+	box-sizing: border-box;
+	max-width: 100%;
+}
+
+.alexblair-ai-failover-wrap .form-table .large-text,
+.alexblair-ai-failover-wrap .form-table .regular-text,
+.alexblair-ai-failover-wrap .form-table textarea.large-text {
+	width: 100%;
+}
+
+.alexblair-ai-failover-wrap .form-table input[type="number"] {
+	width: 8em;
+}
+
+.alexblair-ai-failover-wrap .alexblair-ai-failover-presets {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 5px;
+	margin-top: 6px;
+}
+
+/* --------------------------------------------------------------------------
+ * 2. 模型区工具栏：全选 / 全不选 / 筛选 / 启用计数
+ * -------------------------------------------------------------------------- */
+
+.alexblair-ai-failover-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin: 12px 0;
+	padding: 10px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+}
+
+.alexblair-ai-failover-toolbar__title {
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.alexblair-ai-failover-toolbar__search {
+	flex: 1 1 180px;
+	min-width: 0;
+}
+
+.alexblair-ai-failover-toolbar__search input {
+	width: 100%;
+	box-sizing: border-box;
+	min-height: 34px;
+}
+
+.alexblair-ai-failover-toolbar__count {
+	color: #646970;
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+ * 3. 卡片栅格：移动端 1 列 / 平板 2 列 / 宽屏 PC 3 列
+ * -------------------------------------------------------------------------- */
+
+.alexblair-ai-failover-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 12px;
+	align-items: start;
+}
+
+@media (min-width: 700px) {
+	.alexblair-ai-failover-grid {
+		grid-template-columns: repeat( 2, minmax( 0, 1fr ) );
+	}
+}
+
+@media (min-width: 1500px) {
+	.alexblair-ai-failover-grid {
+		grid-template-columns: repeat( 3, minmax( 0, 1fr ) );
+	}
+}
+
+.alexblair-ai-failover-card {
+	min-width: 0;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #a7aaad;
+	border-radius: 6px;
+	box-shadow: 0 1px 1px rgba( 0, 0, 0, 0.04 );
+	overflow: hidden;
+}
+
+.alexblair-ai-failover-card.is-enabled {
+	border-left-color: #2271b1;
+}
+
+.alexblair-ai-failover-card[hidden] {
+	display: none;
+}
+
+.alexblair-ai-failover-card__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 8px 10px;
+	padding: 12px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.alexblair-ai-failover-card__toggle {
+	flex: 0 0 auto;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.alexblair-ai-failover-card__toggle input[type="checkbox"] {
+	width: 20px;
+	height: 20px;
+	margin: 0;
+}
+
+.alexblair-ai-failover-card__identity {
+	flex: 1 1 200px;
+	min-width: 0;
+}
+
+.alexblair-ai-failover-card__id {
+	display: block;
+	margin: 0 0 5px;
+	color: #646970;
+	font-size: 12px;
+	line-height: 1.45;
+	/* 长 ID（如 opencode-free/deepseek-v4.1-flash-free）必须整串可见。 */
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+.alexblair-ai-failover-card__name-label {
+	display: block;
+	margin-bottom: 3px;
+	color: #646970;
+	font-size: 11px;
+}
+
+.alexblair-ai-failover-card__name {
+	display: block;
+	width: 100%;
+	min-height: 38px;
+	font-size: 14px;
+}
+
+.alexblair-ai-failover-card__headmeta {
+	flex: 0 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 4px;
+	margin-left: auto;
+}
+
+.alexblair-ai-failover-badge {
+	display: inline-block;
+	padding: 2px 7px;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #3c434a;
+	font-size: 11px;
+	line-height: 1.5;
+	white-space: nowrap;
+}
+
+.alexblair-ai-failover-badge--vision {
+	border-color: #b8d8bf;
+	background: #edfaef;
+	color: #1d7b34;
+}
+
+.alexblair-ai-failover-badge--api {
+	border-color: #b4d1e8;
+	background: #f0f7fc;
+	color: #2271b1;
+}
+
+.alexblair-ai-failover-badge--off {
+	color: #646970;
+}
+
+/* --------------------------------------------------------------------------
+ * 4. 卡片字段区
+ * -------------------------------------------------------------------------- */
+
+.alexblair-ai-failover-card__body {
+	padding: 2px 12px 12px;
+}
+
+.alexblair-ai-failover-field {
+	padding: 10px 0;
+	border-bottom: 1px dashed #dcdcde;
+}
+
+.alexblair-ai-failover-field:last-child {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.alexblair-ai-failover-field__title {
+	margin: 0 0 7px;
+	color: #3c434a;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.alexblair-ai-failover-field__title .alexblair-ai-failover-field__hint {
+	font-weight: 400;
+	color: #646970;
+}
+
+.alexblair-ai-failover-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 10px;
+}
+
+.alexblair-ai-failover-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 5px;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	font-size: 12px;
+	line-height: 1.4;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.alexblair-ai-failover-chip:hover {
+	background: #f6f7f7;
+}
+
+.alexblair-ai-failover-chip input[type="checkbox"] {
+	margin: 1px 0 0;
+}
+
+.alexblair-ai-failover-chip input:checked + span {
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.alexblair-ai-failover-field--split {
+	display: grid;
+	grid-template-columns: repeat( 2, minmax( 0, 1fr ) );
+	gap: 12px;
+}
+
+@media (max-width: 420px) {
+	.alexblair-ai-failover-field--split {
+		grid-template-columns: minmax( 0, 1fr );
+	}
+}
+
+.alexblair-ai-failover-number {
+	display: block;
+	width: 100%;
+	min-height: 36px;
+	box-sizing: border-box;
+	font-variant-numeric: tabular-nums;
+}
+
+.alexblair-ai-failover-source {
+	color: #3c434a;
+	font-size: 12px;
+	overflow-wrap: anywhere;
+}
+
+.alexblair-ai-failover-source small {
+	display: block;
+	margin-top: 3px;
+	color: #646970;
+	line-height: 1.45;
+}
+
+.alexblair-ai-failover-empty {
+	grid-column: 1 / -1;
+	margin: 0;
+	padding: 24px 16px;
+	text-align: center;
+	color: #646970;
+	background: #fff;
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+}
+
+.alexblair-ai-failover-empty[hidden] {
+	display: none;
+}
+
+/* ===== AI Pool：账号卡片与路由日志 ===== */
+.alexblair-ai-failover-pool-accounts {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	margin: 12px 0 20px;
+}
+
+.alexblair-ai-failover-account {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	overflow: hidden;
+}
+
+.alexblair-ai-failover-account.is-enabled {
+	border-color: #b8d4b8;
+}
+
+.alexblair-ai-failover-account__head {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 10px 14px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.alexblair-ai-failover-account__order {
+	font-weight: 600;
+	color: #646970;
+	min-width: 28px;
+}
+
+.alexblair-ai-failover-account__label {
+	flex: 1 1 220px;
+	min-width: 160px;
+}
+
+.alexblair-ai-failover-account__protocol {
+	font-size: 12px;
+	color: #50575e;
+	text-transform: lowercase;
+}
+
+.alexblair-ai-failover-account__actions {
+	display: flex;
+	gap: 4px;
+	margin-left: auto;
+}
+
+.alexblair-ai-failover-account__grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px 16px;
+	padding: 14px;
+}
+
+.alexblair-ai-failover-account__field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+}
+
+.alexblair-ai-failover-account__field--wide {
+	grid-column: span 2;
+}
+
+.alexblair-ai-failover-account__field--check {
+	flex-direction: row;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.alexblair-ai-failover-account__field > span:first-child {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.alexblair-ai-failover-account__field input[type="number"] {
+	max-width: 120px;
+}
+
+.alexblair-ai-failover-account__health {
+	margin: 0;
+	padding: 10px 14px;
+	border-top: 1px solid #f0f0f1;
+	background: #fbfbfb;
+	color: #646970;
+}
+
+.alexblair-ai-failover-account-result {
+	margin-left: 8px;
+}
+
+.alexblair-ai-failover-account-result.is-ok {
+	color: #1e7a34;
+}
+
+.alexblair-ai-failover-account-result.is-error {
+	color: #b32d2e;
+}
+
+.alexblair-ai-failover-error {
+	color: #b32d2e;
+}
+
+.alexblair-ai-failover-pool-log td,
+.alexblair-ai-failover-pool-log th {
+	vertical-align: top;
+}
+
+.alexblair-ai-failover-pool-log code {
+	word-break: break-all;
+}
+
+@media (max-width: 1100px) {
+	.alexblair-ai-failover-account__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 720px) {
+	.alexblair-ai-failover-account__grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.alexblair-ai-failover-account__field--wide {
+		grid-column: span 1;
+	}
+
+	.alexblair-ai-failover-account__actions {
+		margin-left: 0;
+		width: 100%;
+	}
+}
+
+/* Pool 账号卡片的宽字段（与第一版 --wide 类名并存，兼容两种写法）。 */
+.alexblair-ai-failover-account__wide {
+	grid-column: span 2;
+}
+
+@media (max-width: 720px) {
+	.alexblair-ai-failover-account__wide {
+		grid-column: span 1;
+	}
+}
+
+.alexblair-ai-failover-account__footer {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	padding: 10px 14px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.alexblair-ai-failover-account__result.is-ok {
+	color: #1e7a34;
+}
+
+.alexblair-ai-failover-account__result.is-error {
+	color: #b32d2e;
+}
+
+.alexblair-ai-failover-pool-summary {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 10px 0 14px;
+}
+
+.alexblair-ai-failover-warning {
+	color: #b32d2e;
+}
+
+.alexblair-ai-failover-diag__skip {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+	margin: 8px 0 12px;
+}
+
+.alexblair-ai-failover-diag__skip label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.alexblair-ai-failover-diag__result {
+	margin-top: 12px;
+}
+
+.alexblair-ai-failover-diag__result table {
+	margin-top: 8px;
+}
+
+/* 功能池 */
+.alexblair-ai-failover-pools {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin: 12px 0 16px;
+}
+
+.alexblair-ai-failover-pool-row {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.alexblair-ai-failover-pool-row__head {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 10px 14px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.alexblair-ai-failover-pool-row__order {
+	font-weight: 600;
+	color: #646970;
+	min-width: 28px;
+}
+
+.alexblair-ai-failover-pool-row__label {
+	flex: 1 1 220px;
+	min-width: 160px;
+}
+
+.alexblair-ai-failover-pool-row__model-id {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.alexblair-ai-failover-pool-row__grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+	gap: 12px 16px;
+	padding: 14px;
+}
+
+.alexblair-ai-failover-pool-row__field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+}
+
+.alexblair-ai-failover-pool-row__field--wide select {
+	min-height: 90px;
+}
+
+@media (max-width: 720px) {
+	.alexblair-ai-failover-pool-row__grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
